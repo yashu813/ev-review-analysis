@@ -1,0 +1,801 @@
+review_id,model,source,review_date,rating,review_text
+309,BYD Atto 3,YouTube,2023-01-01,5,"Absolutely love this car! Great value for money considering the low running cost. I get solid mileage on a single charge, no range anxiety at all. The interior is premium and super comfortable for long drives."
+312,Tesla Model Y,Amazon,2023-01-02,5,Really happy with my purchase. Battery holds up great even on long highway drives. Handling is excellent and the ride is silky smooth.
+737,Tata Nexon EV,Google Reviews,2023-01-05,2,Would not recommend it. The interior feels cheap and plasticky for the price.
+506,BYD Atto 3,Google Reviews,2023-01-07,5,Absolutely love this car! The interior is premium and super comfortable for long drives. Great value for money considering the low running cost.
+260,BYD Atto 3,Amazon,2023-01-07,4,"Highly recommend it. Spacious cabin and a quiet, comfortable ride. Instant torque and acceleration make driving so much fun."
+526,BYD Atto 3,Google Reviews,2023-01-09,5,"Best decision I made this year. Great value for money considering the low running cost. Real world range is better than advertised, very impressed."
+313,BYD Atto 3,Amazon,2023-01-09,4,Really happy with my purchase. The charging network coverage has been reliable for me.
+112,Nissan Leaf,Twitter,2023-01-09,3,"Average experience so far, still getting used to it."
+495,BYD Atto 3,YouTube,2023-01-11,2,"Would not recommend it. Performance drops noticeably when the battery is low. The infotainment system is laggy and frustrating to use. Way too expensive for what it offers, not worth the money."
+283,Nissan Leaf,Amazon,2023-01-11,2,Expected much more for the money. The infotainment system is laggy and frustrating to use.
+606,Mahindra XUV400,CarDekho,2023-01-12,2,Regret buying this. Back seat is cramped and uncomfortable on long trips. Acceleration feels sluggish compared to what i expected.
+742,Hyundai Kona Electric,CarDekho,2023-01-14,2,Quite disappointed with this car. Finding a working charging station is a nightmare. Back seat is cramped and uncomfortable on long trips. Acceleration feels sluggish compared to what i expected.
+227,MG ZS EV,CarDekho,2023-01-15,4,Highly recommend it. Great value for money considering the low running cost.
+538,Nissan Leaf,Twitter,2023-01-16,5,Absolutely love this car! The service experience was smooth and the staff was helpful.
+468,Tesla Model Y,Amazon,2023-01-20,2,"Would not recommend it. Way too expensive for what it offers, not worth the money."
+572,Hyundai Kona Electric,Amazon,2023-01-20,4,"Best decision I made this year. I get solid mileage on a single charge, no range anxiety at all."
+705,Tata Tiago EV,Amazon,2023-01-23,2,Quite disappointed with this car. The motor whines at high speed which is annoying. The price is on the higher side and service costs add up.
+202,MG ZS EV,YouTube,2023-01-24,5,Highly recommend it. Charging at home overnight is effortless and cheap. Quick and hassle free service every time.
+453,Tesla Model Y,CarDekho,2023-01-25,2,Expected much more for the money. After sales service is terrible and parts take weeks to arrive. Acceleration feels sluggish compared to what i expected.
+350,MG ZS EV,CarDekho,2023-01-27,2,Regret buying this. The motor whines at high speed which is annoying. Back seat is cramped and uncomfortable on long trips.
+103,Tata Nexon EV,YouTube,2023-02-07,5,"Highly recommend it. Charging at home overnight is effortless and cheap. Handling is excellent and the ride is silky smooth. I get solid mileage on a single charge, no range anxiety at all."
+690,Nissan Leaf,Amazon,2023-02-11,3,"Mixed feelings about it, some good points and some bad ones."
+218,Tata Nexon EV,Twitter,2023-02-13,5,"Highly recommend it. Overall a fantastic value package for the features you get. I get solid mileage on a single charge, no range anxiety at all."
+264,Tesla Model Y,Google Reviews,2023-02-13,4,Best decision I made this year. The battery range is amazing and easily lasts my weekly commute. After sales support has been prompt and reliable. Charging at home overnight is effortless and cheap.
+375,Tata Tiago EV,CarDekho,2023-02-13,3,"Decent EV for city use, has its ups and downs."
+594,Mahindra XUV400,YouTube,2023-02-14,2,"Would not recommend it. Range anxiety is real, i constantly worry about running out of charge. The infotainment system is laggy and frustrating to use."
+174,Hyundai Kona Electric,CarDekho,2023-02-15,2,"Quite disappointed with this car. Real range is much lower than the claimed figures, disappointing. Resale value is poor which makes it a bad investment."
+329,Mahindra XUV400,Amazon,2023-02-15,5,Absolutely love this car! The savings on fuel make it totally worth the price. Fast charging is super convenient and quick.
+473,BYD Atto 3,YouTube,2023-02-17,5,Best decision I made this year. The service experience was smooth and the staff was helpful.
+54,Mahindra XUV400,YouTube,2023-02-21,5,"Really happy with my purchase. I get solid mileage on a single charge, no range anxiety at all."
+346,Tesla Model 3,YouTube,2023-02-21,3,"Average experience so far, still getting used to it."
+445,Hyundai Kona Electric,Google Reviews,2023-02-22,3,"It is an okay car overall, nothing special but does the job."
+156,Hyundai Kona Electric,Google Reviews,2023-02-23,2,Expected much more for the money. Back seat is cramped and uncomfortable on long trips. The service center is unhelpful and overcharges for repairs. Finding a working charging station is a nightmare.
+438,Nissan Leaf,CarDekho,2023-02-24,5,Absolutely love this car! After sales support has been prompt and reliable. The interior is premium and super comfortable for long drives. Overall a fantastic value package for the features you get.
+328,Mahindra XUV400,Twitter,2023-02-26,2,Expected much more for the money. Back seat is cramped and uncomfortable on long trips. The range drops drastically in winter and it worries me.
+153,BYD Atto 3,Amazon,2023-02-28,5,"Best decision I made this year. Spacious cabin and a quiet, comfortable ride. The battery range is amazing and easily lasts my weekly commute."
+325,Nissan Leaf,CarDekho,2023-03-01,2,Quite disappointed with this car. Finding a working charging station is a nightmare. Back seat is cramped and uncomfortable on long trips.
+248,Tata Nexon EV,YouTube,2023-03-01,4,Best decision I made this year. The interior is premium and super comfortable for long drives. Instant torque and acceleration make driving so much fun.
+87,Tata Nexon EV,Amazon,2023-03-03,2,"Would not recommend it. Performance drops noticeably when the battery is low. Real range is much lower than the claimed figures, disappointing."
+322,Tata Tiago EV,Amazon,2023-03-03,2,Quite disappointed with this car. Acceleration feels sluggish compared to what i expected. The range drops drastically in winter and it worries me.
+686,Tesla Model 3,Google Reviews,2023-03-03,5,Best decision I made this year. After sales support has been prompt and reliable. Great value for money considering the low running cost.
+29,Kia EV6,Google Reviews,2023-03-04,5,"Really happy with my purchase. Great value for money considering the low running cost. Instant torque and acceleration make driving so much fun. Spacious cabin and a quiet, comfortable ride."
+372,Tata Tiago EV,Google Reviews,2023-03-04,4,Highly recommend it. Battery holds up great even on long highway drives.
+230,Hyundai Kona Electric,CarDekho,2023-03-05,5,Absolutely love this car! Overall a fantastic value package for the features you get. Quick and hassle free service every time. Love the touchscreen and the seats are very comfy.
+700,MG ZS EV,Amazon,2023-03-06,2,"Mixed feelings about it, some good points and some bad ones."
+175,Tata Nexon EV,CarDekho,2023-03-06,4,Highly recommend it. Quick and hassle free service every time. Charging at home overnight is effortless and cheap.
+171,Kia EV6,YouTube,2023-03-06,5,Really happy with my purchase. Fast charging is super convenient and quick. Great value for money considering the low running cost.
+21,Tata Tiago EV,CarDekho,2023-03-07,3,"The car is fine, meets basic expectations but could be better."
+586,Tata Tiago EV,CarDekho,2023-03-09,2,Would not recommend it. The price is on the higher side and service costs add up.
+502,Tesla Model Y,Twitter,2023-03-11,5,Absolutely love this car! Overall a fantastic value package for the features you get. The pickup is smooth and the car feels powerful.
+124,Kia EV6,CarDekho,2023-03-12,1,Would not recommend it. Battery drains too fast when using the ac.
+146,Mahindra XUV400,Twitter,2023-03-15,2,Would not recommend it. Slow charging speed is a big drawback for long trips. Performance drops noticeably when the battery is low.
+357,Mahindra XUV400,Twitter,2023-03-16,1,"Would not recommend it. Real range is much lower than the claimed figures, disappointing. Poor customer support, nobody responds to complaints."
+236,Tata Tiago EV,Google Reviews,2023-03-16,4,Absolutely love this car! After sales support has been prompt and reliable. Battery holds up great even on long highway drives.
+732,Tata Tiago EV,CarDekho,2023-03-22,1,Regret buying this. Slow charging speed is a big drawback for long trips. After sales service is terrible and parts take weeks to arrive.
+6,Tesla Model Y,YouTube,2023-03-22,4,Highly recommend it. The interior is premium and super comfortable for long drives. Overall a fantastic value package for the features you get.
+560,Kia EV6,YouTube,2023-03-22,4,Absolutely love this car! Quick and hassle free service every time. Love the touchscreen and the seats are very comfy. Battery holds up great even on long highway drives.
+324,Tesla Model Y,Twitter,2023-03-22,2,"Would not recommend it. Poor customer support, nobody responds to complaints."
+7,Tata Tiago EV,Twitter,2023-03-23,2,Quite disappointed with this car. The infotainment system is laggy and frustrating to use. Charging takes forever and public chargers are always broken.
+494,Tata Tiago EV,Twitter,2023-03-23,5,Absolutely love this car! The pickup is smooth and the car feels powerful. The interior is premium and super comfortable for long drives.
+666,Mahindra XUV400,Twitter,2023-03-24,2,Quite disappointed with this car. The price is on the higher side and service costs add up. After sales service is terrible and parts take weeks to arrive.
+195,Tesla Model 3,Amazon,2023-03-25,4,Best decision I made this year. The interior is premium and super comfortable for long drives. The service experience was smooth and the staff was helpful.
+311,Hyundai Kona Electric,Twitter,2023-03-26,3,"Average experience so far, still getting used to it."
+563,Tata Nexon EV,Twitter,2023-03-26,5,"Highly recommend it. Instant torque and acceleration make driving so much fun. Spacious cabin and a quiet, comfortable ride. Battery holds up great even on long highway drives."
+756,MG ZS EV,Google Reviews,2023-03-28,5,Really happy with my purchase. The service experience was smooth and the staff was helpful.
+74,Mahindra XUV400,CarDekho,2023-03-29,3,"Average experience so far, still getting used to it."
+333,MG ZS EV,Twitter,2023-03-30,2,Expected much more for the money. Acceleration feels sluggish compared to what i expected.
+228,Mahindra XUV400,Twitter,2023-03-30,2,Expected much more for the money. The interior feels cheap and plasticky for the price. Slow charging speed is a big drawback for long trips.
+348,BYD Atto 3,Amazon,2023-03-31,4,Highly recommend it. The charging network coverage has been reliable for me. Battery holds up great even on long highway drives. After sales support has been prompt and reliable.
+735,Hyundai Kona Electric,Amazon,2023-04-03,5,"Really happy with my purchase. Real world range is better than advertised, very impressed."
+134,BYD Atto 3,Amazon,2023-04-04,1,Regret buying this. Performance drops noticeably when the battery is low. The price is on the higher side and service costs add up.
+345,BYD Atto 3,CarDekho,2023-04-05,4,Really happy with my purchase. Great value for money considering the low running cost. The battery range is amazing and easily lasts my weekly commute. The service experience was smooth and the staff was helpful.
+5,Tesla Model Y,YouTube,2023-04-10,3,"Average experience so far, still getting used to it."
+106,Tesla Model Y,YouTube,2023-04-11,1,"Regret buying this. Resale value is poor which makes it a bad investment. Acceleration feels sluggish compared to what i expected. Real range is much lower than the claimed figures, disappointing."
+26,BYD Atto 3,Google Reviews,2023-04-11,1,Would not recommend it. The motor whines at high speed which is annoying. Finding a working charging station is a nightmare.
+736,Kia EV6,Amazon,2023-04-12,4,"Really happy with my purchase. Spacious cabin and a quiet, comfortable ride. Great value for money considering the low running cost."
+351,Tata Tiago EV,CarDekho,2023-04-13,4,Best decision I made this year. The battery range is amazing and easily lasts my weekly commute. The savings on fuel make it totally worth the price.
+242,Tata Tiago EV,Amazon,2023-04-14,5,"Absolutely love this car! The service experience was smooth and the staff was helpful. I get solid mileage on a single charge, no range anxiety at all."
+68,Kia EV6,CarDekho,2023-04-15,5,"Really happy with my purchase. Spacious cabin and a quiet, comfortable ride. Handling is excellent and the ride is silky smooth."
+425,BYD Atto 3,Amazon,2023-04-16,5,"Best decision I made this year. Instant torque and acceleration make driving so much fun. Spacious cabin and a quiet, comfortable ride. After sales support has been prompt and reliable."
+520,Tata Nexon EV,YouTube,2023-04-16,5,Absolutely love this car! Quick and hassle free service every time. Overall a fantastic value package for the features you get.
+419,Tesla Model 3,CarDekho,2023-04-17,4,Really happy with my purchase. Quick and hassle free service every time. Instant torque and acceleration make driving so much fun. The interior is premium and super comfortable for long drives.
+364,Hyundai Kona Electric,Twitter,2023-04-18,1,Regret buying this. Charging takes forever and public chargers are always broken. Acceleration feels sluggish compared to what i expected.
+774,Tata Tiago EV,CarDekho,2023-04-20,5,"Really happy with my purchase. Overall a fantastic value package for the features you get. Spacious cabin and a quiet, comfortable ride."
+733,Tesla Model 3,CarDekho,2023-04-21,5,Highly recommend it. The battery range is amazing and easily lasts my weekly commute.
+118,Nissan Leaf,Twitter,2023-04-21,4,"Best decision I made this year. I get solid mileage on a single charge, no range anxiety at all. The savings on fuel make it totally worth the price. Quick and hassle free service every time."
+430,Tata Tiago EV,Twitter,2023-04-21,2,"Would not recommend it. Real range is much lower than the claimed figures, disappointing. Way too expensive for what it offers, not worth the money. Finding a working charging station is a nightmare."
+662,Tata Nexon EV,YouTube,2023-04-22,2,"Decent EV for city use, has its ups and downs."
+483,Nissan Leaf,CarDekho,2023-04-22,2,Would not recommend it. Performance drops noticeably when the battery is low. The interior feels cheap and plasticky for the price.
+633,Mahindra XUV400,Twitter,2023-04-23,4,Absolutely love this car! Charging at home overnight is effortless and cheap. Overall a fantastic value package for the features you get. The battery range is amazing and easily lasts my weekly commute.
+658,Kia EV6,CarDekho,2023-04-24,2,"Expected much more for the money. Real range is much lower than the claimed figures, disappointing."
+697,Hyundai Kona Electric,Amazon,2023-04-24,2,Quite disappointed with this car. Back seat is cramped and uncomfortable on long trips.
+772,Tata Nexon EV,CarDekho,2023-04-25,5,Absolutely love this car! The pickup is smooth and the car feels powerful.
+566,Kia EV6,Amazon,2023-04-26,2,"Regret buying this. Finding a working charging station is a nightmare. Range anxiety is real, i constantly worry about running out of charge."
+593,Tesla Model Y,Amazon,2023-04-27,4,Really happy with my purchase. The pickup is smooth and the car feels powerful. Battery holds up great even on long highway drives.
+46,Kia EV6,Google Reviews,2023-04-29,2,"Regret buying this. Range anxiety is real, i constantly worry about running out of charge. The service center is unhelpful and overcharges for repairs."
+119,MG ZS EV,YouTube,2023-04-30,2,"Expected much more for the money. Real range is much lower than the claimed figures, disappointing. The infotainment system is laggy and frustrating to use. Way too expensive for what it offers, not worth the money."
+443,Tata Nexon EV,Google Reviews,2023-05-03,1,"Quite disappointed with this car. Way too expensive for what it offers, not worth the money. Performance drops noticeably when the battery is low."
+399,Tata Tiago EV,Google Reviews,2023-05-03,5,Absolutely love this car! Instant torque and acceleration make driving so much fun.
+665,Nissan Leaf,YouTube,2023-05-05,1,Would not recommend it. Performance drops noticeably when the battery is low. After sales service is terrible and parts take weeks to arrive. The infotainment system is laggy and frustrating to use.
+515,Tesla Model 3,YouTube,2023-05-05,2,Regret buying this. The service center is unhelpful and overcharges for repairs. The price is on the higher side and service costs add up. The infotainment system is laggy and frustrating to use.
+187,Mahindra XUV400,CarDekho,2023-05-05,5,Really happy with my purchase. Overall a fantastic value package for the features you get. The charging network coverage has been reliable for me.
+185,BYD Atto 3,CarDekho,2023-05-06,4,"Best decision I made this year. Spacious cabin and a quiet, comfortable ride. I get solid mileage on a single charge, no range anxiety at all. Great value for money considering the low running cost."
+177,Hyundai Kona Electric,Twitter,2023-05-08,2,Quite disappointed with this car. Battery drains too fast when using the ac. Finding a working charging station is a nightmare.
+531,MG ZS EV,Twitter,2023-05-09,5,Really happy with my purchase. Fast charging is super convenient and quick. Great value for money considering the low running cost. The battery range is amazing and easily lasts my weekly commute.
+541,Mahindra XUV400,Amazon,2023-05-09,2,Would not recommend it. Resale value is poor which makes it a bad investment.
+645,BYD Atto 3,Amazon,2023-05-10,5,Absolutely love this car! After sales support has been prompt and reliable.
+710,Hyundai Kona Electric,Google Reviews,2023-05-10,1,Quite disappointed with this car. Charging takes forever and public chargers are always broken. After sales service is terrible and parts take weeks to arrive.
+206,Kia EV6,Amazon,2023-05-12,4,"Best decision I made this year. I get solid mileage on a single charge, no range anxiety at all. Handling is excellent and the ride is silky smooth."
+190,Mahindra XUV400,Twitter,2023-05-12,2,Expected much more for the money. Acceleration feels sluggish compared to what i expected. Back seat is cramped and uncomfortable on long trips. The range drops drastically in winter and it worries me.
+406,Hyundai Kona Electric,Twitter,2023-05-13,5,Really happy with my purchase. Quick and hassle free service every time.
+158,MG ZS EV,YouTube,2023-05-13,5,Really happy with my purchase. Love the touchscreen and the seats are very comfy.
+344,Tesla Model 3,CarDekho,2023-05-14,5,Absolutely love this car! The battery range is amazing and easily lasts my weekly commute. Instant torque and acceleration make driving so much fun.
+578,BYD Atto 3,Google Reviews,2023-05-15,4,"Mixed feelings about it, some good points and some bad ones."
+95,MG ZS EV,Google Reviews,2023-05-15,5,Absolutely love this car! Love the touchscreen and the seats are very comfy. The pickup is smooth and the car feels powerful.
+707,MG ZS EV,Google Reviews,2023-05-16,2,Expected much more for the money. Performance drops noticeably when the battery is low. The infotainment system is laggy and frustrating to use.
+34,Mahindra XUV400,Twitter,2023-05-16,3,"It is an okay car overall, nothing special but does the job."
+793,Tesla Model 3,YouTube,2023-05-17,5,Highly recommend it. Overall a fantastic value package for the features you get. Love the touchscreen and the seats are very comfy.
+383,Mahindra XUV400,YouTube,2023-05-19,4,Best decision I made this year. Love the touchscreen and the seats are very comfy. Great value for money considering the low running cost. The battery range is amazing and easily lasts my weekly commute.
+120,Tata Tiago EV,Google Reviews,2023-05-19,5,Absolutely love this car! The savings on fuel make it totally worth the price.
+685,Nissan Leaf,Twitter,2023-05-20,3,"The car is fine, meets basic expectations but could be better."
+429,Tata Nexon EV,YouTube,2023-05-24,1,"Quite disappointed with this car. Back seat is cramped and uncomfortable on long trips. Poor customer support, nobody responds to complaints."
+619,Hyundai Kona Electric,Twitter,2023-05-25,4,Best decision I made this year. The charging network coverage has been reliable for me.
+461,Nissan Leaf,Google Reviews,2023-05-26,1,"Regret buying this. Way too expensive for what it offers, not worth the money."
+140,Nissan Leaf,Amazon,2023-05-26,4,Really happy with my purchase. Great value for money considering the low running cost. The service experience was smooth and the staff was helpful.
+719,Kia EV6,Amazon,2023-05-28,4,Really happy with my purchase. Quick and hassle free service every time. The pickup is smooth and the car feels powerful.
+377,Nissan Leaf,CarDekho,2023-06-01,5,Highly recommend it. The interior is premium and super comfortable for long drives. Handling is excellent and the ride is silky smooth.
+213,Kia EV6,YouTube,2023-06-01,4,"Really happy with my purchase. Spacious cabin and a quiet, comfortable ride."
+711,Hyundai Kona Electric,Twitter,2023-06-01,4,Absolutely love this car! The charging network coverage has been reliable for me. Quick and hassle free service every time.
+131,Hyundai Kona Electric,Google Reviews,2023-06-01,3,"It is an okay car overall, nothing special but does the job."
+422,Hyundai Kona Electric,YouTube,2023-06-02,2,Would not recommend it. Performance drops noticeably when the battery is low.
+247,Nissan Leaf,YouTube,2023-06-02,4,"The car is fine, meets basic expectations but could be better."
+703,Tata Nexon EV,YouTube,2023-06-04,5,"Best decision I made this year. Real world range is better than advertised, very impressed."
+214,Hyundai Kona Electric,YouTube,2023-06-05,2,Quite disappointed with this car. The range drops drastically in winter and it worries me. The interior feels cheap and plasticky for the price.
+562,Mahindra XUV400,CarDekho,2023-06-06,2,"Would not recommend it. Battery drains too fast when using the ac. Resale value is poor which makes it a bad investment. Poor customer support, nobody responds to complaints."
+35,Hyundai Kona Electric,Twitter,2023-06-11,3,"It is an okay car overall, nothing special but does the job."
+141,BYD Atto 3,Twitter,2023-06-11,2,"Expected much more for the money. Real range is much lower than the claimed figures, disappointing."
+341,Tesla Model Y,Amazon,2023-06-11,5,"Highly recommend it. Real world range is better than advertised, very impressed. Spacious cabin and a quiet, comfortable ride. The savings on fuel make it totally worth the price."
+310,Tata Nexon EV,Twitter,2023-06-12,3,"The car is fine, meets basic expectations but could be better."
+536,MG ZS EV,Twitter,2023-06-12,2,"The car is fine, meets basic expectations but could be better."
+471,Tata Nexon EV,YouTube,2023-06-13,4,"Really happy with my purchase. Love the touchscreen and the seats are very comfy. Real world range is better than advertised, very impressed."
+544,Kia EV6,Google Reviews,2023-06-14,5,"Highly recommend it. Spacious cabin and a quiet, comfortable ride. Overall a fantastic value package for the features you get."
+479,Tata Tiago EV,Google Reviews,2023-06-15,5,Highly recommend it. Handling is excellent and the ride is silky smooth.
+693,BYD Atto 3,Twitter,2023-06-15,1,"Quite disappointed with this car. Finding a working charging station is a nightmare. Way too expensive for what it offers, not worth the money."
+162,Nissan Leaf,CarDekho,2023-06-16,2,Would not recommend it. The service center is unhelpful and overcharges for repairs.
+725,Tata Nexon EV,Twitter,2023-06-17,4,Highly recommend it. Charging at home overnight is effortless and cheap.
+282,Tata Tiago EV,Twitter,2023-06-20,5,Absolutely love this car! Quick and hassle free service every time. Love the touchscreen and the seats are very comfy.
+482,Mahindra XUV400,Twitter,2023-06-21,4,Really happy with my purchase. The pickup is smooth and the car feels powerful. The charging network coverage has been reliable for me. The interior is premium and super comfortable for long drives.
+797,Tata Nexon EV,Twitter,2023-06-23,2,Quite disappointed with this car. Acceleration feels sluggish compared to what i expected. Resale value is poor which makes it a bad investment.
+757,Tesla Model Y,Twitter,2023-06-23,4,"It is an okay car overall, nothing special but does the job."
+788,Tesla Model Y,Twitter,2023-06-24,1,"Regret buying this. Range anxiety is real, i constantly worry about running out of charge. Performance drops noticeably when the battery is low."
+374,Tesla Model Y,YouTube,2023-06-27,3,"Mixed feelings about it, some good points and some bad ones."
+474,Mahindra XUV400,Google Reviews,2023-06-28,4,Best decision I made this year. Battery holds up great even on long highway drives. Love the touchscreen and the seats are very comfy.
+720,MG ZS EV,YouTube,2023-06-29,5,Absolutely love this car! Love the touchscreen and the seats are very comfy. The savings on fuel make it totally worth the price. The battery range is amazing and easily lasts my weekly commute.
+108,Tata Nexon EV,CarDekho,2023-06-29,4,Highly recommend it. Great value for money considering the low running cost. Instant torque and acceleration make driving so much fun.
+467,Mahindra XUV400,Amazon,2023-06-29,5,Best decision I made this year. The pickup is smooth and the car feels powerful. After sales support has been prompt and reliable.
+680,BYD Atto 3,YouTube,2023-06-30,2,"Would not recommend it. Way too expensive for what it offers, not worth the money. The range drops drastically in winter and it worries me."
+770,MG ZS EV,Google Reviews,2023-06-30,5,Absolutely love this car! Instant torque and acceleration make driving so much fun. Battery holds up great even on long highway drives. Fast charging is super convenient and quick.
+359,MG ZS EV,CarDekho,2023-07-01,4,"Best decision I made this year. Fast charging is super convenient and quick. Spacious cabin and a quiet, comfortable ride."
+45,Tesla Model Y,Twitter,2023-07-02,5,Best decision I made this year. The savings on fuel make it totally worth the price. Love the touchscreen and the seats are very comfy.
+239,Hyundai Kona Electric,Amazon,2023-07-02,3,"Mixed feelings about it, some good points and some bad ones."
+722,MG ZS EV,YouTube,2023-07-03,5,"Highly recommend it. Fast charging is super convenient and quick. Battery holds up great even on long highway drives. Spacious cabin and a quiet, comfortable ride."
+702,Tesla Model Y,YouTube,2023-07-03,3,"The car is fine, meets basic expectations but could be better."
+592,BYD Atto 3,Amazon,2023-07-03,2,Expected much more for the money. The interior feels cheap and plasticky for the price. The service center is unhelpful and overcharges for repairs.
+139,MG ZS EV,Amazon,2023-07-04,4,Absolutely love this car! Handling is excellent and the ride is silky smooth. Love the touchscreen and the seats are very comfy.
+647,Tata Tiago EV,YouTube,2023-07-05,4,Best decision I made this year. After sales support has been prompt and reliable. Instant torque and acceleration make driving so much fun.
+624,Hyundai Kona Electric,YouTube,2023-07-07,4,"Decent EV for city use, has its ups and downs."
+257,Mahindra XUV400,YouTube,2023-07-08,1,Would not recommend it. After sales service is terrible and parts take weeks to arrive. Performance drops noticeably when the battery is low. Back seat is cramped and uncomfortable on long trips.
+370,Mahindra XUV400,YouTube,2023-07-09,3,"Average experience so far, still getting used to it."
+224,Nissan Leaf,YouTube,2023-07-10,1,Would not recommend it. Finding a working charging station is a nightmare.
+347,Hyundai Kona Electric,CarDekho,2023-07-11,5,Highly recommend it. The service experience was smooth and the staff was helpful. The pickup is smooth and the car feels powerful. Love the touchscreen and the seats are very comfy.
+701,Hyundai Kona Electric,Amazon,2023-07-12,4,Highly recommend it. The pickup is smooth and the car feels powerful. Love the touchscreen and the seats are very comfy. Battery holds up great even on long highway drives.
+319,Kia EV6,Google Reviews,2023-07-13,2,"Would not recommend it. Poor customer support, nobody responds to complaints. Battery drains too fast when using the ac."
+25,Tata Tiago EV,CarDekho,2023-07-14,1,"Regret buying this. Range anxiety is real, i constantly worry about running out of charge."
+405,Hyundai Kona Electric,Google Reviews,2023-07-15,5,"Best decision I made this year. Handling is excellent and the ride is silky smooth. Real world range is better than advertised, very impressed. Love the touchscreen and the seats are very comfy."
+726,Tesla Model Y,Google Reviews,2023-07-18,4,Best decision I made this year. Instant torque and acceleration make driving so much fun. The savings on fuel make it totally worth the price.
+442,Mahindra XUV400,Google Reviews,2023-07-21,4,Best decision I made this year. Charging at home overnight is effortless and cheap. The interior is premium and super comfortable for long drives.
+412,Tesla Model Y,YouTube,2023-07-23,1,Regret buying this. Performance drops noticeably when the battery is low. The range drops drastically in winter and it worries me.
+537,BYD Atto 3,Twitter,2023-07-23,2,"Quite disappointed with this car. Poor customer support, nobody responds to complaints."
+368,Kia EV6,YouTube,2023-07-24,2,Quite disappointed with this car. The range drops drastically in winter and it worries me. The price is on the higher side and service costs add up.
+43,BYD Atto 3,CarDekho,2023-07-24,1,Expected much more for the money. Resale value is poor which makes it a bad investment. Charging takes forever and public chargers are always broken.
+219,BYD Atto 3,CarDekho,2023-07-26,4,Best decision I made this year. The savings on fuel make it totally worth the price.
+439,Tesla Model 3,Twitter,2023-07-28,1,Regret buying this. The price is on the higher side and service costs add up. Slow charging speed is a big drawback for long trips.
+336,MG ZS EV,Amazon,2023-07-30,2,"Expected much more for the money. Way too expensive for what it offers, not worth the money."
+505,Tata Tiago EV,Twitter,2023-07-31,5,Really happy with my purchase. Charging at home overnight is effortless and cheap. Quick and hassle free service every time.
+265,Hyundai Kona Electric,Amazon,2023-08-01,5,Absolutely love this car! Overall a fantastic value package for the features you get. Battery holds up great even on long highway drives. Love the touchscreen and the seats are very comfy.
+215,Tata Nexon EV,Google Reviews,2023-08-01,4,"Absolutely love this car! Handling is excellent and the ride is silky smooth. Spacious cabin and a quiet, comfortable ride."
+628,Tesla Model Y,Twitter,2023-08-02,2,Expected much more for the money. The infotainment system is laggy and frustrating to use. Charging takes forever and public chargers are always broken.
+403,BYD Atto 3,Twitter,2023-08-03,5,Absolutely love this car! After sales support has been prompt and reliable. The charging network coverage has been reliable for me.
+37,MG ZS EV,Google Reviews,2023-08-04,5,Really happy with my purchase. Quick and hassle free service every time.
+649,BYD Atto 3,CarDekho,2023-08-04,3,"The car is fine, meets basic expectations but could be better."
+19,Kia EV6,YouTube,2023-08-05,2,Regret buying this. Slow charging speed is a big drawback for long trips. Acceleration feels sluggish compared to what i expected.
+27,BYD Atto 3,YouTube,2023-08-07,5,"Really happy with my purchase. Real world range is better than advertised, very impressed."
+4,MG ZS EV,CarDekho,2023-08-09,2,Expected much more for the money. Slow charging speed is a big drawback for long trips.
+481,MG ZS EV,Amazon,2023-08-10,4,Absolutely love this car! Overall a fantastic value package for the features you get. Charging at home overnight is effortless and cheap.
+684,Nissan Leaf,CarDekho,2023-08-10,5,Highly recommend it. Fast charging is super convenient and quick. The pickup is smooth and the car feels powerful. Quick and hassle free service every time.
+446,Hyundai Kona Electric,Google Reviews,2023-08-14,2,Quite disappointed with this car. Performance drops noticeably when the battery is low. Back seat is cramped and uncomfortable on long trips.
+149,MG ZS EV,Twitter,2023-08-15,2,Quite disappointed with this car. The motor whines at high speed which is annoying. The infotainment system is laggy and frustrating to use.
+245,Tata Nexon EV,Google Reviews,2023-08-15,2,Would not recommend it. The infotainment system is laggy and frustrating to use. The service center is unhelpful and overcharges for repairs.
+332,Tesla Model 3,CarDekho,2023-08-17,4,"Absolutely love this car! Spacious cabin and a quiet, comfortable ride."
+408,Tesla Model 3,CarDekho,2023-08-18,5,Really happy with my purchase. The savings on fuel make it totally worth the price. Instant torque and acceleration make driving so much fun.
+786,Nissan Leaf,Google Reviews,2023-08-18,5,Really happy with my purchase. The pickup is smooth and the car feels powerful.
+97,Nissan Leaf,Amazon,2023-08-19,2,Quite disappointed with this car. The service center is unhelpful and overcharges for repairs. Slow charging speed is a big drawback for long trips.
+576,Mahindra XUV400,Twitter,2023-08-19,5,Highly recommend it. After sales support has been prompt and reliable.
+220,Tesla Model 3,Google Reviews,2023-08-20,1,"Would not recommend it. The interior feels cheap and plasticky for the price. Way too expensive for what it offers, not worth the money."
+78,Tata Tiago EV,Twitter,2023-08-21,1,Regret buying this. Finding a working charging station is a nightmare. Performance drops noticeably when the battery is low.
+683,Tesla Model Y,Twitter,2023-08-22,1,Regret buying this. Performance drops noticeably when the battery is low. Slow charging speed is a big drawback for long trips.
+739,Tata Tiago EV,Google Reviews,2023-08-22,2,Expected much more for the money. Acceleration feels sluggish compared to what i expected. Battery drains too fast when using the ac.
+10,Hyundai Kona Electric,Amazon,2023-08-23,4,Really happy with my purchase. Charging at home overnight is effortless and cheap. The pickup is smooth and the car feels powerful.
+747,BYD Atto 3,YouTube,2023-08-25,2,"Quite disappointed with this car. Acceleration feels sluggish compared to what i expected. Back seat is cramped and uncomfortable on long trips. Way too expensive for what it offers, not worth the money."
+623,BYD Atto 3,YouTube,2023-08-26,2,Regret buying this. The range drops drastically in winter and it worries me. The motor whines at high speed which is annoying.
+2,Tesla Model Y,CarDekho,2023-08-27,1,Quite disappointed with this car. Back seat is cramped and uncomfortable on long trips.
+244,Mahindra XUV400,Twitter,2023-08-28,3,"It is an okay car overall, nothing special but does the job."
+682,Tesla Model Y,Amazon,2023-08-29,2,"Expected much more for the money. Real range is much lower than the claimed figures, disappointing. After sales service is terrible and parts take weeks to arrive. The interior feels cheap and plasticky for the price."
+150,Hyundai Kona Electric,CarDekho,2023-08-30,5,Really happy with my purchase. The battery range is amazing and easily lasts my weekly commute. Love the touchscreen and the seats are very comfy.
+510,Mahindra XUV400,Twitter,2023-08-31,5,Best decision I made this year. The savings on fuel make it totally worth the price.
+496,Tesla Model 3,Twitter,2023-09-02,4,"Really happy with my purchase. The charging network coverage has been reliable for me. Real world range is better than advertised, very impressed."
+32,Tata Tiago EV,Twitter,2023-09-02,2,Regret buying this. Performance drops noticeably when the battery is low.
+84,Tesla Model Y,CarDekho,2023-09-03,2,Would not recommend it. Slow charging speed is a big drawback for long trips.
+334,MG ZS EV,Google Reviews,2023-09-06,2,"Regret buying this. Way too expensive for what it offers, not worth the money."
+449,Kia EV6,Google Reviews,2023-09-07,2,Would not recommend it. The infotainment system is laggy and frustrating to use. Battery drains too fast when using the ac. The service center is unhelpful and overcharges for repairs.
+155,Tata Nexon EV,Amazon,2023-09-11,2,Quite disappointed with this car. The range drops drastically in winter and it worries me. The motor whines at high speed which is annoying.
+304,Tata Nexon EV,CarDekho,2023-09-13,2,Quite disappointed with this car. Finding a working charging station is a nightmare.
+764,Nissan Leaf,YouTube,2023-09-15,5,Best decision I made this year. Battery holds up great even on long highway drives. The savings on fuel make it totally worth the price.
+280,MG ZS EV,CarDekho,2023-09-16,1,Expected much more for the money. Performance drops noticeably when the battery is low.
+173,Nissan Leaf,Twitter,2023-09-17,5,Highly recommend it. Fast charging is super convenient and quick. The battery range is amazing and easily lasts my weekly commute. The savings on fuel make it totally worth the price.
+779,Tesla Model 3,YouTube,2023-09-19,5,"Highly recommend it. Quick and hassle free service every time. Real world range is better than advertised, very impressed."
+109,MG ZS EV,YouTube,2023-09-19,4,Highly recommend it. Love the touchscreen and the seats are very comfy. Fast charging is super convenient and quick. Instant torque and acceleration make driving so much fun.
+654,MG ZS EV,Amazon,2023-09-19,4,"Average experience so far, still getting used to it."
+450,Tesla Model Y,YouTube,2023-09-20,2,"Average experience so far, still getting used to it."
+768,MG ZS EV,CarDekho,2023-09-20,5,Highly recommend it. The service experience was smooth and the staff was helpful.
+659,Nissan Leaf,Twitter,2023-09-21,2,Expected much more for the money. Resale value is poor which makes it a bad investment. Acceleration feels sluggish compared to what i expected.
+256,Mahindra XUV400,Twitter,2023-09-21,2,Would not recommend it. The price is on the higher side and service costs add up. Charging takes forever and public chargers are always broken. Back seat is cramped and uncomfortable on long trips.
+500,Tesla Model Y,Google Reviews,2023-09-21,5,Best decision I made this year. The interior is premium and super comfortable for long drives.
+660,Hyundai Kona Electric,Amazon,2023-09-22,5,Highly recommend it. Great value for money considering the low running cost.
+489,Kia EV6,Twitter,2023-09-25,4,Highly recommend it. Instant torque and acceleration make driving so much fun. Great value for money considering the low running cost.
+499,Kia EV6,Amazon,2023-09-25,2,"The car is fine, meets basic expectations but could be better."
+255,Tata Nexon EV,Amazon,2023-09-25,2,Would not recommend it. The price is on the higher side and service costs add up. After sales service is terrible and parts take weeks to arrive.
+229,Tata Tiago EV,Amazon,2023-09-25,5,Highly recommend it. Fast charging is super convenient and quick.
+392,Hyundai Kona Electric,Twitter,2023-09-25,5,Best decision I made this year. Instant torque and acceleration make driving so much fun.
+787,BYD Atto 3,CarDekho,2023-09-26,5,Really happy with my purchase. Love the touchscreen and the seats are very comfy.
+753,Tesla Model 3,YouTube,2023-09-27,4,"Really happy with my purchase. Handling is excellent and the ride is silky smooth. I get solid mileage on a single charge, no range anxiety at all. After sales support has been prompt and reliable."
+378,Hyundai Kona Electric,YouTube,2023-09-28,2,Regret buying this. The range drops drastically in winter and it worries me.
+472,Tata Tiago EV,Amazon,2023-09-28,5,Really happy with my purchase. After sales support has been prompt and reliable. Instant torque and acceleration make driving so much fun.
+36,Tesla Model Y,CarDekho,2023-09-28,4,Best decision I made this year. The interior is premium and super comfortable for long drives. Quick and hassle free service every time.
+550,Tesla Model 3,Google Reviews,2023-09-30,5,Highly recommend it. Overall a fantastic value package for the features you get.
+571,Tata Tiago EV,Google Reviews,2023-10-05,2,"Quite disappointed with this car. Way too expensive for what it offers, not worth the money."
+88,MG ZS EV,YouTube,2023-10-06,5,"Absolutely love this car! Spacious cabin and a quiet, comfortable ride. After sales support has been prompt and reliable."
+166,Tesla Model Y,CarDekho,2023-10-07,5,Absolutely love this car! Quick and hassle free service every time.
+226,Mahindra XUV400,YouTube,2023-10-07,1,Expected much more for the money. Resale value is poor which makes it a bad investment. Performance drops noticeably when the battery is low.
+674,Tesla Model Y,Amazon,2023-10-08,2,"Would not recommend it. The price is on the higher side and service costs add up. Real range is much lower than the claimed figures, disappointing. Charging takes forever and public chargers are always broken."
+618,Tata Nexon EV,CarDekho,2023-10-08,5,"Absolutely love this car! The savings on fuel make it totally worth the price. Spacious cabin and a quiet, comfortable ride."
+780,Nissan Leaf,Amazon,2023-10-08,4,Best decision I made this year. Great value for money considering the low running cost. Charging at home overnight is effortless and cheap.
+274,Tata Nexon EV,YouTube,2023-10-10,5,Really happy with my purchase. The savings on fuel make it totally worth the price. After sales support has been prompt and reliable.
+3,BYD Atto 3,Google Reviews,2023-10-12,1,Expected much more for the money. The interior feels cheap and plasticky for the price.
+776,BYD Atto 3,CarDekho,2023-10-12,2,"Average experience so far, still getting used to it."
+290,Tata Tiago EV,CarDekho,2023-10-13,1,"Expected much more for the money. Range anxiety is real, i constantly worry about running out of charge. The infotainment system is laggy and frustrating to use. Finding a working charging station is a nightmare."
+73,MG ZS EV,Twitter,2023-10-14,5,"Really happy with my purchase. The savings on fuel make it totally worth the price. Real world range is better than advertised, very impressed. The pickup is smooth and the car feels powerful."
+610,Tesla Model Y,CarDekho,2023-10-15,2,Regret buying this. The interior feels cheap and plasticky for the price. After sales service is terrible and parts take weeks to arrive.
+391,Kia EV6,Google Reviews,2023-10-17,4,Best decision I made this year. Overall a fantastic value package for the features you get. The interior is premium and super comfortable for long drives. Instant torque and acceleration make driving so much fun.
+529,Kia EV6,Twitter,2023-10-19,2,Would not recommend it. Acceleration feels sluggish compared to what i expected. Finding a working charging station is a nightmare. Resale value is poor which makes it a bad investment.
+80,Tesla Model 3,Google Reviews,2023-10-19,3,"The car is fine, meets basic expectations but could be better."
+464,Tata Tiago EV,Amazon,2023-10-19,3,"Average experience so far, still getting used to it."
+556,Tesla Model 3,Amazon,2023-10-19,2,"The car is fine, meets basic expectations but could be better."
+651,Nissan Leaf,Amazon,2023-10-23,4,Really happy with my purchase. The pickup is smooth and the car feels powerful. After sales support has been prompt and reliable.
+200,Tesla Model Y,Amazon,2023-10-25,5,"Really happy with my purchase. The pickup is smooth and the car feels powerful. I get solid mileage on a single charge, no range anxiety at all."
+85,Kia EV6,YouTube,2023-10-26,5,Highly recommend it. Fast charging is super convenient and quick.
+15,Hyundai Kona Electric,Amazon,2023-10-28,4,"It is an okay car overall, nothing special but does the job."
+590,Tata Nexon EV,YouTube,2023-10-29,2,"Average experience so far, still getting used to it."
+75,Tesla Model 3,Amazon,2023-10-29,5,"Highly recommend it. Handling is excellent and the ride is silky smooth. Spacious cabin and a quiet, comfortable ride. The charging network coverage has been reliable for me."
+132,Kia EV6,Google Reviews,2023-10-29,5,Best decision I made this year. Love the touchscreen and the seats are very comfy. Quick and hassle free service every time.
+434,Nissan Leaf,Twitter,2023-10-29,4,"Decent EV for city use, has its ups and downs."
+458,Nissan Leaf,Google Reviews,2023-10-30,1,Would not recommend it. Acceleration feels sluggish compared to what i expected.
+111,Hyundai Kona Electric,Google Reviews,2023-10-30,2,Expected much more for the money. Acceleration feels sluggish compared to what i expected. After sales service is terrible and parts take weeks to arrive.
+687,Hyundai Kona Electric,CarDekho,2023-10-30,5,Highly recommend it. The pickup is smooth and the car feels powerful.
+761,MG ZS EV,Amazon,2023-11-01,4,"Decent EV for city use, has its ups and downs."
+395,Hyundai Kona Electric,Google Reviews,2023-11-04,2,Expected much more for the money. Resale value is poor which makes it a bad investment. Slow charging speed is a big drawback for long trips.
+650,Nissan Leaf,YouTube,2023-11-05,2,"Would not recommend it. The range drops drastically in winter and it worries me. Way too expensive for what it offers, not worth the money."
+129,Tesla Model 3,Google Reviews,2023-11-05,2,Would not recommend it. Performance drops noticeably when the battery is low.
+192,Mahindra XUV400,CarDekho,2023-11-08,3,"It is an okay car overall, nothing special but does the job."
+721,MG ZS EV,Google Reviews,2023-11-08,1,Expected much more for the money. Finding a working charging station is a nightmare. The service center is unhelpful and overcharges for repairs.
+574,Tata Tiago EV,Google Reviews,2023-11-09,3,"It is an okay car overall, nothing special but does the job."
+293,Tesla Model Y,CarDekho,2023-11-09,5,Really happy with my purchase. The interior is premium and super comfortable for long drives. Quick and hassle free service every time.
+595,Tesla Model 3,YouTube,2023-11-12,2,Would not recommend it. The interior feels cheap and plasticky for the price. Charging takes forever and public chargers are always broken.
+114,Tesla Model Y,Amazon,2023-11-13,4,Really happy with my purchase. Love the touchscreen and the seats are very comfy. Overall a fantastic value package for the features you get.
+620,Tata Nexon EV,Amazon,2023-11-15,3,"Average experience so far, still getting used to it."
+137,MG ZS EV,Google Reviews,2023-11-16,3,"The car is fine, meets basic expectations but could be better."
+641,Mahindra XUV400,Google Reviews,2023-11-16,2,Quite disappointed with this car. Finding a working charging station is a nightmare.
+798,MG ZS EV,Amazon,2023-11-17,1,Expected much more for the money. Acceleration feels sluggish compared to what i expected. Finding a working charging station is a nightmare.
+504,Tata Nexon EV,YouTube,2023-11-18,2,Quite disappointed with this car. The price is on the higher side and service costs add up. Battery drains too fast when using the ac.
+93,BYD Atto 3,Amazon,2023-11-19,3,"Mixed feelings about it, some good points and some bad ones."
+217,Tata Tiago EV,YouTube,2023-11-21,5,Best decision I made this year. The savings on fuel make it totally worth the price. The interior is premium and super comfortable for long drives.
+353,Tata Tiago EV,Google Reviews,2023-11-22,3,"Decent EV for city use, has its ups and downs."
+712,Tata Nexon EV,YouTube,2023-11-24,5,Highly recommend it. The interior is premium and super comfortable for long drives. Great value for money considering the low running cost.
+57,MG ZS EV,Twitter,2023-11-24,1,Regret buying this. The service center is unhelpful and overcharges for repairs. Charging takes forever and public chargers are always broken. Resale value is poor which makes it a bad investment.
+617,MG ZS EV,CarDekho,2023-11-25,4,Absolutely love this car! Battery holds up great even on long highway drives.
+154,Kia EV6,CarDekho,2023-11-26,5,"Absolutely love this car! I get solid mileage on a single charge, no range anxiety at all. After sales support has been prompt and reliable."
+71,Kia EV6,Twitter,2023-11-27,4,"Highly recommend it. Spacious cabin and a quiet, comfortable ride. After sales support has been prompt and reliable."
+302,Mahindra XUV400,CarDekho,2023-11-28,4,Best decision I made this year. Battery holds up great even on long highway drives. Love the touchscreen and the seats are very comfy.
+278,Kia EV6,CarDekho,2023-11-30,2,"Average experience so far, still getting used to it."
+714,Hyundai Kona Electric,Amazon,2023-12-01,5,Really happy with my purchase. Battery holds up great even on long highway drives. Fast charging is super convenient and quick. After sales support has been prompt and reliable.
+48,MG ZS EV,YouTube,2023-12-01,4,Best decision I made this year. Love the touchscreen and the seats are very comfy. Great value for money considering the low running cost.
+355,BYD Atto 3,Amazon,2023-12-06,4,"Absolutely love this car! Real world range is better than advertised, very impressed. Quick and hassle free service every time. The interior is premium and super comfortable for long drives."
+569,BYD Atto 3,Amazon,2023-12-06,5,Best decision I made this year. The savings on fuel make it totally worth the price. The battery range is amazing and easily lasts my weekly commute.
+616,Kia EV6,Amazon,2023-12-08,4,Absolutely love this car! Battery holds up great even on long highway drives.
+681,Nissan Leaf,Twitter,2023-12-09,5,Best decision I made this year. Battery holds up great even on long highway drives.
+698,Tata Tiago EV,CarDekho,2023-12-09,4,"Absolutely love this car! Spacious cabin and a quiet, comfortable ride. Real world range is better than advertised, very impressed. Overall a fantastic value package for the features you get."
+51,Mahindra XUV400,Google Reviews,2023-12-10,5,Absolutely love this car! Handling is excellent and the ride is silky smooth. Fast charging is super convenient and quick. Quick and hassle free service every time.
+327,Tesla Model Y,Amazon,2023-12-10,4,"Best decision I made this year. Great value for money considering the low running cost. Spacious cabin and a quiet, comfortable ride. The service experience was smooth and the staff was helpful."
+61,Tesla Model 3,YouTube,2023-12-11,5,"Highly recommend it. Spacious cabin and a quiet, comfortable ride. The service experience was smooth and the staff was helpful. Charging at home overnight is effortless and cheap."
+759,Tesla Model Y,CarDekho,2023-12-11,5,"Absolutely love this car! The pickup is smooth and the car feels powerful. Spacious cabin and a quiet, comfortable ride."
+63,BYD Atto 3,Twitter,2023-12-12,5,Best decision I made this year. Fast charging is super convenient and quick. The pickup is smooth and the car feels powerful. After sales support has been prompt and reliable.
+673,Tata Tiago EV,YouTube,2023-12-12,1,"Would not recommend it. The interior feels cheap and plasticky for the price. Charging takes forever and public chargers are always broken. Range anxiety is real, i constantly worry about running out of charge."
+745,Hyundai Kona Electric,CarDekho,2023-12-13,3,"Decent EV for city use, has its ups and downs."
+198,BYD Atto 3,CarDekho,2023-12-15,5,Highly recommend it. Charging at home overnight is effortless and cheap.
+100,MG ZS EV,YouTube,2023-12-15,5,Really happy with my purchase. Handling is excellent and the ride is silky smooth. The charging network coverage has been reliable for me.
+607,Tesla Model Y,Twitter,2023-12-16,1,Regret buying this. The price is on the higher side and service costs add up. Battery drains too fast when using the ac.
+532,BYD Atto 3,CarDekho,2023-12-17,1,Would not recommend it. Charging takes forever and public chargers are always broken.
+706,Nissan Leaf,Google Reviews,2023-12-18,4,"Decent EV for city use, has its ups and downs."
+386,Mahindra XUV400,Twitter,2023-12-19,4,Highly recommend it. The pickup is smooth and the car feels powerful. The interior is premium and super comfortable for long drives.
+246,BYD Atto 3,Amazon,2023-12-19,4,"Highly recommend it. Real world range is better than advertised, very impressed. Love the touchscreen and the seats are very comfy."
+143,Mahindra XUV400,Amazon,2023-12-20,5,"Best decision I made this year. Quick and hassle free service every time. The pickup is smooth and the car feels powerful. Spacious cabin and a quiet, comfortable ride."
+241,Tata Tiago EV,YouTube,2023-12-21,5,Highly recommend it. The pickup is smooth and the car feels powerful. Love the touchscreen and the seats are very comfy.
+678,Tesla Model Y,Twitter,2023-12-23,4,"Highly recommend it. Love the touchscreen and the seats are very comfy. Real world range is better than advertised, very impressed."
+316,Tata Nexon EV,YouTube,2023-12-26,2,Quite disappointed with this car. After sales service is terrible and parts take weeks to arrive. Slow charging speed is a big drawback for long trips.
+656,Tesla Model Y,YouTube,2023-12-26,4,"Absolutely love this car! I get solid mileage on a single charge, no range anxiety at all."
+553,Kia EV6,YouTube,2023-12-27,2,"Would not recommend it. Range anxiety is real, i constantly worry about running out of charge. Slow charging speed is a big drawback for long trips. Back seat is cramped and uncomfortable on long trips."
+76,Mahindra XUV400,Twitter,2023-12-27,5,"Best decision I made this year. The savings on fuel make it totally worth the price. Spacious cabin and a quiet, comfortable ride."
+699,Tata Tiago EV,Twitter,2023-12-28,4,Really happy with my purchase. After sales support has been prompt and reliable.
+642,Hyundai Kona Electric,YouTube,2023-12-28,2,"Expected much more for the money. Back seat is cramped and uncomfortable on long trips. Range anxiety is real, i constantly worry about running out of charge."
+41,Tata Tiago EV,Amazon,2023-12-29,2,Would not recommend it. Finding a working charging station is a nightmare. The range drops drastically in winter and it worries me. The price is on the higher side and service costs add up.
+136,Tesla Model Y,YouTube,2023-12-29,4,"Mixed feelings about it, some good points and some bad ones."
+795,Tata Tiago EV,YouTube,2023-12-29,2,Quite disappointed with this car. The range drops drastically in winter and it worries me.
+342,Tesla Model Y,CarDekho,2023-12-31,1,Regret buying this. After sales service is terrible and parts take weeks to arrive. The interior feels cheap and plasticky for the price.
+755,Nissan Leaf,Twitter,2024-01-01,1,Expected much more for the money. The service center is unhelpful and overcharges for repairs.
+552,Tesla Model Y,Google Reviews,2024-01-02,4,Highly recommend it. The charging network coverage has been reliable for me. Quick and hassle free service every time. The interior is premium and super comfortable for long drives.
+555,Mahindra XUV400,Twitter,2024-01-04,2,Would not recommend it. The infotainment system is laggy and frustrating to use. Slow charging speed is a big drawback for long trips.
+188,BYD Atto 3,Amazon,2024-01-05,3,"Decent EV for city use, has its ups and downs."
+182,Tata Tiago EV,Twitter,2024-01-06,1,"Would not recommend it. Range anxiety is real, i constantly worry about running out of charge. Charging takes forever and public chargers are always broken."
+160,Hyundai Kona Electric,Amazon,2024-01-07,2,"Expected much more for the money. Poor customer support, nobody responds to complaints."
+47,Mahindra XUV400,CarDekho,2024-01-08,4,"Absolutely love this car! Overall a fantastic value package for the features you get. I get solid mileage on a single charge, no range anxiety at all."
+330,Tesla Model 3,YouTube,2024-01-08,3,"It is an okay car overall, nothing special but does the job."
+321,Kia EV6,YouTube,2024-01-10,2,Would not recommend it. The price is on the higher side and service costs add up.
+525,BYD Atto 3,Twitter,2024-01-10,1,Would not recommend it. Back seat is cramped and uncomfortable on long trips. The service center is unhelpful and overcharges for repairs. Resale value is poor which makes it a bad investment.
+207,Hyundai Kona Electric,Google Reviews,2024-01-10,4,"The car is fine, meets basic expectations but could be better."
+117,Nissan Leaf,Google Reviews,2024-01-10,4,Really happy with my purchase. The battery range is amazing and easily lasts my weekly commute. Instant torque and acceleration make driving so much fun.
+738,Mahindra XUV400,YouTube,2024-01-11,3,"It is an okay car overall, nothing special but does the job."
+231,Tesla Model Y,Twitter,2024-01-12,2,Regret buying this. Resale value is poor which makes it a bad investment. Slow charging speed is a big drawback for long trips. Performance drops noticeably when the battery is low.
+380,BYD Atto 3,Twitter,2024-01-17,1,Would not recommend it. The motor whines at high speed which is annoying.
+728,Mahindra XUV400,Twitter,2024-01-17,1,Quite disappointed with this car. Battery drains too fast when using the ac. The interior feels cheap and plasticky for the price.
+570,Tata Nexon EV,Amazon,2024-01-21,4,"Highly recommend it. The charging network coverage has been reliable for me. Spacious cabin and a quiet, comfortable ride."
+675,Tesla Model Y,Google Reviews,2024-01-21,5,Absolutely love this car! Charging at home overnight is effortless and cheap. Great value for money considering the low running cost. Quick and hassle free service every time.
+545,Tesla Model 3,Google Reviews,2024-01-24,5,Best decision I made this year. The pickup is smooth and the car feels powerful. Overall a fantastic value package for the features you get.
+601,Hyundai Kona Electric,Twitter,2024-01-24,2,Quite disappointed with this car. The motor whines at high speed which is annoying. The interior feels cheap and plasticky for the price.
+349,Mahindra XUV400,Amazon,2024-01-27,4,Really happy with my purchase. Handling is excellent and the ride is silky smooth. The charging network coverage has been reliable for me.
+748,Tesla Model 3,CarDekho,2024-01-27,2,Expected much more for the money. The range drops drastically in winter and it worries me. After sales service is terrible and parts take weeks to arrive.
+58,Tata Nexon EV,CarDekho,2024-01-28,3,"It is an okay car overall, nothing special but does the job."
+314,Tesla Model Y,CarDekho,2024-01-28,2,Would not recommend it. Performance drops noticeably when the battery is low.
+294,Tata Nexon EV,Google Reviews,2024-01-28,4,Highly recommend it. Quick and hassle free service every time. Charging at home overnight is effortless and cheap.
+621,Tesla Model 3,Amazon,2024-01-28,2,Quite disappointed with this car. The interior feels cheap and plasticky for the price. Acceleration feels sluggish compared to what i expected.
+717,Nissan Leaf,Twitter,2024-01-31,1,Expected much more for the money. The service center is unhelpful and overcharges for repairs.
+362,Tesla Model 3,Amazon,2024-01-31,4,Absolutely love this car! Charging at home overnight is effortless and cheap. Battery holds up great even on long highway drives.
+394,Nissan Leaf,YouTube,2024-02-02,5,Best decision I made this year. After sales support has been prompt and reliable.
+455,Hyundai Kona Electric,Amazon,2024-02-03,2,"Expected much more for the money. The motor whines at high speed which is annoying. Poor customer support, nobody responds to complaints."
+28,Nissan Leaf,Amazon,2024-02-04,3,"It is an okay car overall, nothing special but does the job."
+664,Tata Nexon EV,Twitter,2024-02-05,2,Expected much more for the money. The range drops drastically in winter and it worries me. Acceleration feels sluggish compared to what i expected. Slow charging speed is a big drawback for long trips.
+209,Hyundai Kona Electric,CarDekho,2024-02-07,4,Best decision I made this year. Love the touchscreen and the seats are very comfy. Handling is excellent and the ride is silky smooth. Fast charging is super convenient and quick.
+691,Nissan Leaf,Google Reviews,2024-02-08,3,"Mixed feelings about it, some good points and some bad ones."
+634,Nissan Leaf,Google Reviews,2024-02-08,3,"It is an okay car overall, nothing special but does the job."
+457,BYD Atto 3,YouTube,2024-02-09,2,Quite disappointed with this car. Back seat is cramped and uncomfortable on long trips. Battery drains too fast when using the ac.
+167,Nissan Leaf,Amazon,2024-02-10,5,"Best decision I made this year. Instant torque and acceleration make driving so much fun. I get solid mileage on a single charge, no range anxiety at all."
+252,Kia EV6,CarDekho,2024-02-11,3,"The car is fine, meets basic expectations but could be better."
+277,Hyundai Kona Electric,CarDekho,2024-02-12,2,"Would not recommend it. Resale value is poor which makes it a bad investment. Poor customer support, nobody responds to complaints."
+589,MG ZS EV,YouTube,2024-02-12,1,Quite disappointed with this car. Back seat is cramped and uncomfortable on long trips.
+53,Nissan Leaf,YouTube,2024-02-14,2,Would not recommend it. The motor whines at high speed which is annoying.
+627,Mahindra XUV400,YouTube,2024-02-15,2,Quite disappointed with this car. Resale value is poor which makes it a bad investment.
+783,Tata Nexon EV,Amazon,2024-02-15,2,"Expected much more for the money. Acceleration feels sluggish compared to what i expected. Real range is much lower than the claimed figures, disappointing."
+404,Nissan Leaf,YouTube,2024-02-18,2,Would not recommend it. Back seat is cramped and uncomfortable on long trips. Charging takes forever and public chargers are always broken.
+263,Tesla Model 3,Amazon,2024-02-20,4,Absolutely love this car! After sales support has been prompt and reliable. The charging network coverage has been reliable for me.
+262,Tesla Model Y,Twitter,2024-02-20,5,"Best decision I made this year. Spacious cabin and a quiet, comfortable ride. After sales support has been prompt and reliable."
+91,BYD Atto 3,Twitter,2024-02-23,5,Highly recommend it. Charging at home overnight is effortless and cheap. Love the touchscreen and the seats are very comfy.
+585,Tata Tiago EV,Amazon,2024-02-23,1,Would not recommend it. The motor whines at high speed which is annoying. After sales service is terrible and parts take weeks to arrive.
+237,Tesla Model 3,Twitter,2024-02-23,5,Absolutely love this car! Quick and hassle free service every time. The battery range is amazing and easily lasts my weekly commute.
+767,MG ZS EV,YouTube,2024-02-25,1,"Would not recommend it. Back seat is cramped and uncomfortable on long trips. Range anxiety is real, i constantly worry about running out of charge. Charging takes forever and public chargers are always broken."
+527,Hyundai Kona Electric,CarDekho,2024-02-26,2,"Quite disappointed with this car. The motor whines at high speed which is annoying. The price is on the higher side and service costs add up. Real range is much lower than the claimed figures, disappointing."
+94,Mahindra XUV400,YouTube,2024-02-28,4,Absolutely love this car! Handling is excellent and the ride is silky smooth.
+581,Tesla Model 3,Twitter,2024-02-28,2,Would not recommend it. Finding a working charging station is a nightmare.
+447,Mahindra XUV400,CarDekho,2024-03-01,3,"Mixed feelings about it, some good points and some bad ones."
+133,BYD Atto 3,YouTube,2024-03-01,5,"Highly recommend it. I get solid mileage on a single charge, no range anxiety at all. After sales support has been prompt and reliable. Fast charging is super convenient and quick."
+782,Tesla Model Y,Twitter,2024-03-06,4,Best decision I made this year. The charging network coverage has been reliable for me.
+323,Mahindra XUV400,YouTube,2024-03-09,4,"The car is fine, meets basic expectations but could be better."
+577,Kia EV6,CarDekho,2024-03-12,5,"Highly recommend it. Quick and hassle free service every time. Charging at home overnight is effortless and cheap. Real world range is better than advertised, very impressed."
+603,Kia EV6,Twitter,2024-03-13,4,Highly recommend it. The interior is premium and super comfortable for long drives. The battery range is amazing and easily lasts my weekly commute.
+147,Hyundai Kona Electric,Google Reviews,2024-03-15,5,Highly recommend it. Instant torque and acceleration make driving so much fun.
+276,BYD Atto 3,Twitter,2024-03-16,5,Highly recommend it. Battery holds up great even on long highway drives. Handling is excellent and the ride is silky smooth.
+579,Mahindra XUV400,CarDekho,2024-03-16,5,Really happy with my purchase. Love the touchscreen and the seats are very comfy. The service experience was smooth and the staff was helpful.
+752,Tata Nexon EV,YouTube,2024-03-17,4,Best decision I made this year. The charging network coverage has been reliable for me.
+268,Mahindra XUV400,YouTube,2024-03-18,5,"Really happy with my purchase. I get solid mileage on a single charge, no range anxiety at all. The savings on fuel make it totally worth the price."
+564,Nissan Leaf,Google Reviews,2024-03-20,5,"Best decision I made this year. Spacious cabin and a quiet, comfortable ride."
+70,BYD Atto 3,CarDekho,2024-03-21,5,"Highly recommend it. I get solid mileage on a single charge, no range anxiety at all. Instant torque and acceleration make driving so much fun."
+148,Hyundai Kona Electric,Amazon,2024-03-23,2,"Expected much more for the money. Way too expensive for what it offers, not worth the money. Battery drains too fast when using the ac. Acceleration feels sluggish compared to what i expected."
+279,BYD Atto 3,CarDekho,2024-03-24,4,"Absolutely love this car! Overall a fantastic value package for the features you get. Real world range is better than advertised, very impressed. The charging network coverage has been reliable for me."
+20,Nissan Leaf,Twitter,2024-03-24,4,"Decent EV for city use, has its ups and downs."
+751,Hyundai Kona Electric,YouTube,2024-03-29,5,Highly recommend it. Instant torque and acceleration make driving so much fun.
+270,Tesla Model 3,Twitter,2024-03-31,1,Quite disappointed with this car. The service center is unhelpful and overcharges for repairs. The motor whines at high speed which is annoying.
+179,MG ZS EV,Twitter,2024-04-01,5,Absolutely love this car! Battery holds up great even on long highway drives. The pickup is smooth and the car feels powerful. Fast charging is super convenient and quick.
+361,Tesla Model Y,Twitter,2024-04-02,5,Best decision I made this year. Charging at home overnight is effortless and cheap.
+492,Tesla Model Y,CarDekho,2024-04-02,4,Really happy with my purchase. Love the touchscreen and the seats are very comfy. The savings on fuel make it totally worth the price.
+128,Tesla Model Y,YouTube,2024-04-04,4,"Absolutely love this car! Great value for money considering the low running cost. I get solid mileage on a single charge, no range anxiety at all."
+340,Tesla Model Y,CarDekho,2024-04-05,5,Absolutely love this car! Fast charging is super convenient and quick.
+677,MG ZS EV,Google Reviews,2024-04-06,1,Would not recommend it. Performance drops noticeably when the battery is low. After sales service is terrible and parts take weeks to arrive.
+305,Nissan Leaf,YouTube,2024-04-07,4,Best decision I made this year. Charging at home overnight is effortless and cheap. Instant torque and acceleration make driving so much fun.
+339,Hyundai Kona Electric,Twitter,2024-04-08,2,Expected much more for the money. The service center is unhelpful and overcharges for repairs. Finding a working charging station is a nightmare. Back seat is cramped and uncomfortable on long trips.
+597,Kia EV6,YouTube,2024-04-09,5,"Really happy with my purchase. Spacious cabin and a quiet, comfortable ride."
+197,Nissan Leaf,Twitter,2024-04-09,3,"The car is fine, meets basic expectations but could be better."
+286,MG ZS EV,Twitter,2024-04-11,4,"Decent EV for city use, has its ups and downs."
+384,Tata Tiago EV,Amazon,2024-04-12,1,Would not recommend it. Charging takes forever and public chargers are always broken.
+110,Nissan Leaf,Twitter,2024-04-12,2,"Regret buying this. Way too expensive for what it offers, not worth the money. Back seat is cramped and uncomfortable on long trips. Finding a working charging station is a nightmare."
+418,Nissan Leaf,YouTube,2024-04-12,5,Really happy with my purchase. The savings on fuel make it totally worth the price.
+275,Kia EV6,CarDekho,2024-04-13,4,"Highly recommend it. Real world range is better than advertised, very impressed. Overall a fantastic value package for the features you get. Love the touchscreen and the seats are very comfy."
+291,Hyundai Kona Electric,CarDekho,2024-04-13,2,Would not recommend it. The interior feels cheap and plasticky for the price.
+615,Tata Tiago EV,Amazon,2024-04-15,3,"Mixed feelings about it, some good points and some bad ones."
+390,Nissan Leaf,Twitter,2024-04-15,5,Best decision I made this year. Love the touchscreen and the seats are very comfy. Overall a fantastic value package for the features you get.
+164,Kia EV6,YouTube,2024-04-17,4,"Best decision I made this year. Charging at home overnight is effortless and cheap. Spacious cabin and a quiet, comfortable ride. The service experience was smooth and the staff was helpful."
+284,Hyundai Kona Electric,YouTube,2024-04-19,5,Really happy with my purchase. Love the touchscreen and the seats are very comfy. Quick and hassle free service every time.
+679,Mahindra XUV400,CarDekho,2024-04-20,4,Best decision I made this year. The charging network coverage has been reliable for me. The battery range is amazing and easily lasts my weekly commute.
+769,Tata Tiago EV,Twitter,2024-04-20,1,Would not recommend it. Acceleration feels sluggish compared to what i expected. Charging takes forever and public chargers are always broken.
+415,MG ZS EV,Twitter,2024-04-20,2,Would not recommend it. Slow charging speed is a big drawback for long trips. The range drops drastically in winter and it worries me. Back seat is cramped and uncomfortable on long trips.
+640,Mahindra XUV400,Twitter,2024-04-21,1,Quite disappointed with this car. Back seat is cramped and uncomfortable on long trips.
+253,MG ZS EV,YouTube,2024-04-22,4,"Mixed feelings about it, some good points and some bad ones."
+99,Nissan Leaf,YouTube,2024-04-28,4,"Average experience so far, still getting used to it."
+23,Kia EV6,Google Reviews,2024-04-29,4,Really happy with my purchase. Great value for money considering the low running cost. Handling is excellent and the ride is silky smooth.
+52,Tesla Model 3,CarDekho,2024-05-01,5,Really happy with my purchase. The service experience was smooth and the staff was helpful. Great value for money considering the low running cost.
+763,Kia EV6,Google Reviews,2024-05-01,1,Regret buying this. Back seat is cramped and uncomfortable on long trips.
+746,Nissan Leaf,Twitter,2024-05-02,4,"Best decision I made this year. I get solid mileage on a single charge, no range anxiety at all. Charging at home overnight is effortless and cheap. Handling is excellent and the ride is silky smooth."
+486,Tata Nexon EV,Twitter,2024-05-03,5,Absolutely love this car! Charging at home overnight is effortless and cheap. Handling is excellent and the ride is silky smooth. Love the touchscreen and the seats are very comfy.
+625,Tesla Model Y,Twitter,2024-05-05,2,Quite disappointed with this car. The price is on the higher side and service costs add up. Acceleration feels sluggish compared to what i expected.
+730,Tata Nexon EV,Amazon,2024-05-06,1,Quite disappointed with this car. The motor whines at high speed which is annoying.
+723,Hyundai Kona Electric,Google Reviews,2024-05-07,4,Absolutely love this car! Battery holds up great even on long highway drives. After sales support has been prompt and reliable.
+365,Kia EV6,Google Reviews,2024-05-09,5,Absolutely love this car! Handling is excellent and the ride is silky smooth. Fast charging is super convenient and quick.
+639,Tesla Model 3,Google Reviews,2024-05-09,1,Regret buying this. The service center is unhelpful and overcharges for repairs. Back seat is cramped and uncomfortable on long trips.
+491,Mahindra XUV400,Google Reviews,2024-05-10,5,"Really happy with my purchase. Handling is excellent and the ride is silky smooth. Spacious cabin and a quiet, comfortable ride."
+708,MG ZS EV,CarDekho,2024-05-10,3,"Average experience so far, still getting used to it."
+463,Tata Tiago EV,Google Reviews,2024-05-13,1,Regret buying this. The service center is unhelpful and overcharges for repairs. The infotainment system is laggy and frustrating to use. The range drops drastically in winter and it worries me.
+420,Tata Nexon EV,YouTube,2024-05-14,4,Absolutely love this car! Love the touchscreen and the seats are very comfy. The pickup is smooth and the car feels powerful. Charging at home overnight is effortless and cheap.
+306,Hyundai Kona Electric,YouTube,2024-05-14,4,Best decision I made this year. Handling is excellent and the ride is silky smooth.
+17,Kia EV6,Twitter,2024-05-15,3,"Mixed feelings about it, some good points and some bad ones."
+369,Nissan Leaf,YouTube,2024-05-15,5,Absolutely love this car! Fast charging is super convenient and quick. The savings on fuel make it totally worth the price.
+671,Tesla Model 3,CarDekho,2024-05-15,1,"Would not recommend it. Real range is much lower than the claimed figures, disappointing. Slow charging speed is a big drawback for long trips. Performance drops noticeably when the battery is low."
+507,Kia EV6,Twitter,2024-05-17,2,Regret buying this. The motor whines at high speed which is annoying.
+661,BYD Atto 3,Amazon,2024-05-18,3,"Average experience so far, still getting used to it."
+604,Kia EV6,Google Reviews,2024-05-23,1,Regret buying this. Resale value is poor which makes it a bad investment. The infotainment system is laggy and frustrating to use.
+360,Kia EV6,Amazon,2024-05-23,2,Would not recommend it. The infotainment system is laggy and frustrating to use. Battery drains too fast when using the ac. Slow charging speed is a big drawback for long trips.
+145,Tesla Model Y,Amazon,2024-05-24,5,Best decision I made this year. Great value for money considering the low running cost. Charging at home overnight is effortless and cheap.
+98,Tesla Model Y,CarDekho,2024-05-25,2,"It is an okay car overall, nothing special but does the job."
+638,Tesla Model 3,Google Reviews,2024-05-25,4,"Highly recommend it. Spacious cabin and a quiet, comfortable ride. Instant torque and acceleration make driving so much fun. The service experience was smooth and the staff was helpful."
+266,Tata Nexon EV,Amazon,2024-05-27,2,"Regret buying this. Real range is much lower than the claimed figures, disappointing. Resale value is poor which makes it a bad investment. Finding a working charging station is a nightmare."
+476,Kia EV6,Amazon,2024-05-28,2,"The car is fine, meets basic expectations but could be better."
+575,MG ZS EV,CarDekho,2024-05-28,4,Best decision I made this year. After sales support has been prompt and reliable. The charging network coverage has been reliable for me. Battery holds up great even on long highway drives.
+191,Tata Nexon EV,YouTube,2024-05-29,3,"Mixed feelings about it, some good points and some bad ones."
+431,BYD Atto 3,Google Reviews,2024-05-31,2,"Quite disappointed with this car. Poor customer support, nobody responds to complaints."
+796,Tesla Model 3,Twitter,2024-05-31,3,"Mixed feelings about it, some good points and some bad ones."
+613,Tesla Model Y,YouTube,2024-06-02,5,Absolutely love this car! Great value for money considering the low running cost. Fast charging is super convenient and quick. After sales support has been prompt and reliable.
+470,BYD Atto 3,Google Reviews,2024-06-06,5,Best decision I made this year. After sales support has been prompt and reliable. Fast charging is super convenient and quick. Overall a fantastic value package for the features you get.
+271,Mahindra XUV400,Google Reviews,2024-06-08,5,Highly recommend it. The battery range is amazing and easily lasts my weekly commute. Fast charging is super convenient and quick.
+181,Nissan Leaf,Twitter,2024-06-09,3,"It is an okay car overall, nothing special but does the job."
+477,Tata Tiago EV,Amazon,2024-06-10,3,"The car is fine, meets basic expectations but could be better."
+288,Tata Nexon EV,CarDekho,2024-06-12,2,Quite disappointed with this car. Resale value is poor which makes it a bad investment.
+497,Kia EV6,CarDekho,2024-06-14,2,"Expected much more for the money. Range anxiety is real, i constantly worry about running out of charge. The price is on the higher side and service costs add up."
+588,Tesla Model 3,CarDekho,2024-06-15,5,Highly recommend it. The interior is premium and super comfortable for long drives.
+421,Hyundai Kona Electric,Google Reviews,2024-06-19,4,Really happy with my purchase. The pickup is smooth and the car feels powerful. Battery holds up great even on long highway drives. The interior is premium and super comfortable for long drives.
+743,Nissan Leaf,YouTube,2024-06-19,3,"The car is fine, meets basic expectations but could be better."
+407,Mahindra XUV400,Google Reviews,2024-06-20,5,Best decision I made this year. Fast charging is super convenient and quick. Battery holds up great even on long highway drives.
+261,Tesla Model Y,Amazon,2024-06-20,1,Expected much more for the money. Battery drains too fast when using the ac. After sales service is terrible and parts take weeks to arrive. Resale value is poor which makes it a bad investment.
+602,Mahindra XUV400,YouTube,2024-06-21,2,"Regret buying this. Back seat is cramped and uncomfortable on long trips. Real range is much lower than the claimed figures, disappointing. Way too expensive for what it offers, not worth the money."
+170,Mahindra XUV400,Google Reviews,2024-06-24,5,Really happy with my purchase. Battery holds up great even on long highway drives.
+631,Tata Nexon EV,YouTube,2024-06-28,1,"Quite disappointed with this car. Way too expensive for what it offers, not worth the money. Acceleration feels sluggish compared to what i expected. Real range is much lower than the claimed figures, disappointing."
+210,Mahindra XUV400,Google Reviews,2024-06-29,4,"Average experience so far, still getting used to it."
+194,MG ZS EV,Google Reviews,2024-06-30,3,"Average experience so far, still getting used to it."
+513,Tata Nexon EV,Google Reviews,2024-06-30,5,Highly recommend it. Charging at home overnight is effortless and cheap. The service experience was smooth and the staff was helpful. The interior is premium and super comfortable for long drives.
+223,Kia EV6,CarDekho,2024-07-01,4,Absolutely love this car! Overall a fantastic value package for the features you get. The service experience was smooth and the staff was helpful.
+16,Hyundai Kona Electric,CarDekho,2024-07-06,5,Really happy with my purchase. The battery range is amazing and easily lasts my weekly commute. Overall a fantastic value package for the features you get. Charging at home overnight is effortless and cheap.
+508,Nissan Leaf,YouTube,2024-07-07,4,Absolutely love this car! Handling is excellent and the ride is silky smooth. Fast charging is super convenient and quick.
+354,Tata Tiago EV,YouTube,2024-07-09,2,Would not recommend it. The infotainment system is laggy and frustrating to use. Battery drains too fast when using the ac.
+533,Nissan Leaf,Amazon,2024-07-10,5,"Absolutely love this car! The savings on fuel make it totally worth the price. Instant torque and acceleration make driving so much fun. Real world range is better than advertised, very impressed."
+281,Mahindra XUV400,YouTube,2024-07-10,2,"Expected much more for the money. Performance drops noticeably when the battery is low. Range anxiety is real, i constantly worry about running out of charge. Poor customer support, nobody responds to complaints."
+750,Hyundai Kona Electric,Google Reviews,2024-07-13,4,Best decision I made this year. After sales support has been prompt and reliable. Handling is excellent and the ride is silky smooth.
+299,Tesla Model 3,YouTube,2024-07-13,2,Regret buying this. The infotainment system is laggy and frustrating to use. After sales service is terrible and parts take weeks to arrive. Battery drains too fast when using the ac.
+413,Tata Nexon EV,Amazon,2024-07-15,2,Expected much more for the money. Back seat is cramped and uncomfortable on long trips. Slow charging speed is a big drawback for long trips.
+367,Nissan Leaf,Google Reviews,2024-07-16,1,"Quite disappointed with this car. The service center is unhelpful and overcharges for repairs. Way too expensive for what it offers, not worth the money."
+469,Tata Tiago EV,Amazon,2024-07-18,2,Expected much more for the money. The infotainment system is laggy and frustrating to use.
+376,Mahindra XUV400,YouTube,2024-07-19,5,Absolutely love this car! Charging at home overnight is effortless and cheap. Quick and hassle free service every time. Great value for money considering the low running cost.
+778,Tata Tiago EV,Twitter,2024-07-19,4,Absolutely love this car! Quick and hassle free service every time.
+441,Nissan Leaf,Twitter,2024-07-19,2,"Expected much more for the money. Slow charging speed is a big drawback for long trips. The infotainment system is laggy and frustrating to use. Way too expensive for what it offers, not worth the money."
+459,Hyundai Kona Electric,Amazon,2024-07-20,4,"Decent EV for city use, has its ups and downs."
+557,Tesla Model 3,Twitter,2024-07-20,2,"Would not recommend it. The price is on the higher side and service costs add up. Real range is much lower than the claimed figures, disappointing."
+635,Tata Nexon EV,CarDekho,2024-07-22,2,Would not recommend it. Performance drops noticeably when the battery is low. After sales service is terrible and parts take weeks to arrive. The infotainment system is laggy and frustrating to use.
+512,MG ZS EV,CarDekho,2024-07-22,4,Absolutely love this car! The charging network coverage has been reliable for me. Love the touchscreen and the seats are very comfy. The service experience was smooth and the staff was helpful.
+800,BYD Atto 3,CarDekho,2024-07-23,2,"Regret buying this. Back seat is cramped and uncomfortable on long trips. Way too expensive for what it offers, not worth the money."
+740,Hyundai Kona Electric,Twitter,2024-07-24,5,Really happy with my purchase. The battery range is amazing and easily lasts my weekly commute. Handling is excellent and the ride is silky smooth.
+580,Hyundai Kona Electric,Amazon,2024-07-24,3,"Decent EV for city use, has its ups and downs."
+82,Tata Tiago EV,Amazon,2024-07-25,1,Regret buying this. Charging takes forever and public chargers are always broken.
+235,Kia EV6,Amazon,2024-07-26,5,"Highly recommend it. The battery range is amazing and easily lasts my weekly commute. Spacious cabin and a quiet, comfortable ride. Instant torque and acceleration make driving so much fun."
+427,BYD Atto 3,Twitter,2024-07-27,5,Absolutely love this car! After sales support has been prompt and reliable. The pickup is smooth and the car feels powerful.
+573,Mahindra XUV400,YouTube,2024-07-28,5,Really happy with my purchase. Charging at home overnight is effortless and cheap. The pickup is smooth and the car feels powerful. The battery range is amazing and easily lasts my weekly commute.
+565,Kia EV6,CarDekho,2024-07-28,2,Expected much more for the money. Slow charging speed is a big drawback for long trips. Acceleration feels sluggish compared to what i expected.
+296,Tata Tiago EV,YouTube,2024-07-29,5,Highly recommend it. Great value for money considering the low running cost.
+205,Tesla Model 3,Google Reviews,2024-07-29,5,Absolutely love this car! The savings on fuel make it totally worth the price. After sales support has been prompt and reliable.
+199,Hyundai Kona Electric,Google Reviews,2024-07-29,1,"Expected much more for the money. Poor customer support, nobody responds to complaints. The price is on the higher side and service costs add up."
+437,Tesla Model Y,Twitter,2024-07-29,2,"Regret buying this. The infotainment system is laggy and frustrating to use. Poor customer support, nobody responds to complaints."
+501,BYD Atto 3,YouTube,2024-07-30,4,"Mixed feelings about it, some good points and some bad ones."
+33,BYD Atto 3,Google Reviews,2024-07-30,5,Absolutely love this car! After sales support has been prompt and reliable. The savings on fuel make it totally worth the price.
+233,Hyundai Kona Electric,Amazon,2024-07-31,2,Expected much more for the money. Charging takes forever and public chargers are always broken. The infotainment system is laggy and frustrating to use.
+371,Tata Tiago EV,Twitter,2024-07-31,5,Highly recommend it. Great value for money considering the low running cost. Charging at home overnight is effortless and cheap. The pickup is smooth and the car feels powerful.
+465,Kia EV6,CarDekho,2024-08-02,2,Regret buying this. The price is on the higher side and service costs add up. The motor whines at high speed which is annoying.
+225,Tesla Model 3,Twitter,2024-08-04,3,"Average experience so far, still getting used to it."
+83,Nissan Leaf,Twitter,2024-08-05,2,Regret buying this. Back seat is cramped and uncomfortable on long trips. The motor whines at high speed which is annoying.
+49,Tata Nexon EV,Google Reviews,2024-08-05,4,Highly recommend it. The interior is premium and super comfortable for long drives. Charging at home overnight is effortless and cheap.
+401,Hyundai Kona Electric,YouTube,2024-08-06,3,"Decent EV for city use, has its ups and downs."
+373,Tesla Model 3,Google Reviews,2024-08-07,2,Expected much more for the money. Back seat is cramped and uncomfortable on long trips. The motor whines at high speed which is annoying. Charging takes forever and public chargers are always broken.
+548,Tesla Model Y,Amazon,2024-08-07,5,Highly recommend it. Fast charging is super convenient and quick. The battery range is amazing and easily lasts my weekly commute.
+663,Tesla Model Y,Amazon,2024-08-08,5,Absolutely love this car! Charging at home overnight is effortless and cheap. Love the touchscreen and the seats are very comfy. Battery holds up great even on long highway drives.
+460,Tesla Model 3,Amazon,2024-08-09,3,"Decent EV for city use, has its ups and downs."
+480,Mahindra XUV400,Amazon,2024-08-09,1,"Would not recommend it. Real range is much lower than the claimed figures, disappointing. Slow charging speed is a big drawback for long trips. Poor customer support, nobody responds to complaints."
+454,Mahindra XUV400,Amazon,2024-08-11,5,Really happy with my purchase. The battery range is amazing and easily lasts my weekly commute. The service experience was smooth and the staff was helpful.
+696,Kia EV6,Google Reviews,2024-08-12,4,Best decision I made this year. The savings on fuel make it totally worth the price.
+81,BYD Atto 3,Amazon,2024-08-13,5,Absolutely love this car! The savings on fuel make it totally worth the price. Charging at home overnight is effortless and cheap. The battery range is amazing and easily lasts my weekly commute.
+212,MG ZS EV,Google Reviews,2024-08-14,2,"It is an okay car overall, nothing special but does the job."
+308,Hyundai Kona Electric,Google Reviews,2024-08-14,2,Regret buying this. The motor whines at high speed which is annoying. Finding a working charging station is a nightmare.
+67,MG ZS EV,Amazon,2024-08-15,5,Absolutely love this car! The charging network coverage has been reliable for me. Love the touchscreen and the seats are very comfy.
+31,Kia EV6,CarDekho,2024-08-15,5,Highly recommend it. The service experience was smooth and the staff was helpful.
+644,Tesla Model 3,YouTube,2024-08-15,4,"Average experience so far, still getting used to it."
+40,Tesla Model 3,Twitter,2024-08-19,4,Really happy with my purchase. The battery range is amazing and easily lasts my weekly commute.
+632,Hyundai Kona Electric,Amazon,2024-08-19,5,Best decision I made this year. Charging at home overnight is effortless and cheap. Quick and hassle free service every time. Overall a fantastic value package for the features you get.
+558,MG ZS EV,Twitter,2024-08-19,1,"Would not recommend it. Range anxiety is real, i constantly worry about running out of charge. The service center is unhelpful and overcharges for repairs."
+12,Kia EV6,YouTube,2024-08-20,4,Best decision I made this year. The charging network coverage has been reliable for me. Quick and hassle free service every time.
+398,Hyundai Kona Electric,Twitter,2024-08-22,4,"The car is fine, meets basic expectations but could be better."
+135,Mahindra XUV400,Amazon,2024-08-23,1,Regret buying this. Acceleration feels sluggish compared to what i expected.
+758,Tesla Model 3,YouTube,2024-08-25,5,"Highly recommend it. I get solid mileage on a single charge, no range anxiety at all. Handling is excellent and the ride is silky smooth."
+127,Hyundai Kona Electric,CarDekho,2024-08-25,3,"Decent EV for city use, has its ups and downs."
+688,BYD Atto 3,CarDekho,2024-08-28,2,Expected much more for the money. The interior feels cheap and plasticky for the price. After sales service is terrible and parts take weeks to arrive.
+689,Kia EV6,CarDekho,2024-08-28,5,"Best decision I made this year. Overall a fantastic value package for the features you get. Real world range is better than advertised, very impressed. Instant torque and acceleration make driving so much fun."
+338,Nissan Leaf,Amazon,2024-08-29,2,Would not recommend it. Performance drops noticeably when the battery is low. The range drops drastically in winter and it worries me.
+267,Kia EV6,Google Reviews,2024-09-01,2,"Quite disappointed with this car. Range anxiety is real, i constantly worry about running out of charge. After sales service is terrible and parts take weeks to arrive."
+55,Mahindra XUV400,Google Reviews,2024-09-01,2,Expected much more for the money. Acceleration feels sluggish compared to what i expected.
+203,MG ZS EV,YouTube,2024-09-03,5,Absolutely love this car! The interior is premium and super comfortable for long drives. Handling is excellent and the ride is silky smooth. Charging at home overnight is effortless and cheap.
+657,Kia EV6,CarDekho,2024-09-05,5,Absolutely love this car! Great value for money considering the low running cost. Fast charging is super convenient and quick.
+144,Tata Tiago EV,YouTube,2024-09-05,5,Best decision I made this year. After sales support has been prompt and reliable. Love the touchscreen and the seats are very comfy.
+318,Mahindra XUV400,Google Reviews,2024-09-06,5,Absolutely love this car! Great value for money considering the low running cost. Instant torque and acceleration make driving so much fun. After sales support has been prompt and reliable.
+741,MG ZS EV,YouTube,2024-09-06,2,Quite disappointed with this car. The price is on the higher side and service costs add up.
+773,Tesla Model Y,CarDekho,2024-09-06,2,Regret buying this. The infotainment system is laggy and frustrating to use.
+771,Tesla Model Y,Twitter,2024-09-08,1,Quite disappointed with this car. The service center is unhelpful and overcharges for repairs.
+484,BYD Atto 3,CarDekho,2024-09-09,5,"Absolutely love this car! Fast charging is super convenient and quick. Spacious cabin and a quiet, comfortable ride. The battery range is amazing and easily lasts my weekly commute."
+646,Tesla Model 3,Amazon,2024-09-10,2,Regret buying this. Resale value is poor which makes it a bad investment. Finding a working charging station is a nightmare.
+716,Hyundai Kona Electric,Google Reviews,2024-09-11,5,"Really happy with my purchase. Spacious cabin and a quiet, comfortable ride."
+518,MG ZS EV,Twitter,2024-09-11,2,Regret buying this. Battery drains too fast when using the ac. After sales service is terrible and parts take weeks to arrive. Finding a working charging station is a nightmare.
+498,MG ZS EV,CarDekho,2024-09-12,5,Best decision I made this year. Battery holds up great even on long highway drives.
+433,Nissan Leaf,YouTube,2024-09-15,2,Regret buying this. Performance drops noticeably when the battery is low.
+216,Hyundai Kona Electric,Twitter,2024-09-16,2,Regret buying this. The interior feels cheap and plasticky for the price. The motor whines at high speed which is annoying. Resale value is poor which makes it a bad investment.
+163,Tata Tiago EV,YouTube,2024-09-17,4,Best decision I made this year. The service experience was smooth and the staff was helpful. The pickup is smooth and the car feels powerful.
+600,Tata Nexon EV,Twitter,2024-09-17,1,"Expected much more for the money. Way too expensive for what it offers, not worth the money. The range drops drastically in winter and it worries me."
+172,Nissan Leaf,Amazon,2024-09-21,5,"Really happy with my purchase. Love the touchscreen and the seats are very comfy. Quick and hassle free service every time. Real world range is better than advertised, very impressed."
+169,BYD Atto 3,YouTube,2024-09-22,4,Really happy with my purchase. The savings on fuel make it totally worth the price.
+121,Tesla Model Y,YouTube,2024-09-22,5,Really happy with my purchase. After sales support has been prompt and reliable. Love the touchscreen and the seats are very comfy.
+567,Tata Nexon EV,Twitter,2024-09-23,2,Quite disappointed with this car. The price is on the higher side and service costs add up. The service center is unhelpful and overcharges for repairs. Slow charging speed is a big drawback for long trips.
+792,MG ZS EV,CarDekho,2024-09-24,5,Absolutely love this car! The pickup is smooth and the car feels powerful. Fast charging is super convenient and quick.
+530,Tesla Model Y,YouTube,2024-09-24,2,Would not recommend it. Acceleration feels sluggish compared to what i expected. Charging takes forever and public chargers are always broken.
+292,Hyundai Kona Electric,YouTube,2024-09-24,5,Absolutely love this car! Love the touchscreen and the seats are very comfy. The savings on fuel make it totally worth the price. Handling is excellent and the ride is silky smooth.
+598,Mahindra XUV400,Twitter,2024-09-26,5,Absolutely love this car! Love the touchscreen and the seats are very comfy.
+417,Hyundai Kona Electric,YouTube,2024-09-28,2,"Would not recommend it. Real range is much lower than the claimed figures, disappointing."
+637,Kia EV6,YouTube,2024-09-30,5,Highly recommend it. The service experience was smooth and the staff was helpful. Instant torque and acceleration make driving so much fun. The charging network coverage has been reliable for me.
+605,Tesla Model 3,YouTube,2024-10-02,1,Quite disappointed with this car. Performance drops noticeably when the battery is low. Finding a working charging station is a nightmare. The interior feels cheap and plasticky for the price.
+96,Tesla Model Y,Amazon,2024-10-07,2,"The car is fine, meets basic expectations but could be better."
+524,Kia EV6,YouTube,2024-10-08,4,Really happy with my purchase. The interior is premium and super comfortable for long drives. Handling is excellent and the ride is silky smooth.
+517,Hyundai Kona Electric,YouTube,2024-10-08,2,"Would not recommend it. Range anxiety is real, i constantly worry about running out of charge. Performance drops noticeably when the battery is low. Way too expensive for what it offers, not worth the money."
+152,BYD Atto 3,YouTube,2024-10-08,1,"Expected much more for the money. Poor customer support, nobody responds to complaints. Back seat is cramped and uncomfortable on long trips. Way too expensive for what it offers, not worth the money."
+561,Kia EV6,Amazon,2024-10-11,2,Would not recommend it. The price is on the higher side and service costs add up. Acceleration feels sluggish compared to what i expected.
+193,MG ZS EV,CarDekho,2024-10-12,5,Best decision I made this year. After sales support has been prompt and reliable. The charging network coverage has been reliable for me.
+9,Tesla Model Y,Google Reviews,2024-10-12,2,"Regret buying this. Way too expensive for what it offers, not worth the money. Poor customer support, nobody responds to complaints."
+8,MG ZS EV,YouTube,2024-10-12,2,"It is an okay car overall, nothing special but does the job."
+335,Mahindra XUV400,Twitter,2024-10-13,5,Absolutely love this car! Fast charging is super convenient and quick. The interior is premium and super comfortable for long drives. After sales support has been prompt and reliable.
+426,Kia EV6,Google Reviews,2024-10-14,5,Absolutely love this car! Love the touchscreen and the seats are very comfy.
+320,Tata Tiago EV,YouTube,2024-10-15,1,"Expected much more for the money. After sales service is terrible and parts take weeks to arrive. Range anxiety is real, i constantly worry about running out of charge."
+180,Nissan Leaf,Twitter,2024-10-16,2,Regret buying this. Finding a working charging station is a nightmare. Acceleration feels sluggish compared to what i expected. Resale value is poor which makes it a bad investment.
+289,Tata Nexon EV,CarDekho,2024-10-17,5,"Really happy with my purchase. The savings on fuel make it totally worth the price. Spacious cabin and a quiet, comfortable ride."
+123,Tesla Model Y,CarDekho,2024-10-19,5,Absolutely love this car! Battery holds up great even on long highway drives. Instant torque and acceleration make driving so much fun.
+196,Mahindra XUV400,Twitter,2024-10-19,5,Absolutely love this car! Quick and hassle free service every time. Charging at home overnight is effortless and cheap.
+11,BYD Atto 3,YouTube,2024-10-20,1,"Regret buying this. Acceleration feels sluggish compared to what i expected. Way too expensive for what it offers, not worth the money."
+636,Tesla Model 3,Amazon,2024-10-25,5,Really happy with my purchase. The pickup is smooth and the car feels powerful. The charging network coverage has been reliable for me.
+358,Nissan Leaf,YouTube,2024-10-26,4,"Really happy with my purchase. Spacious cabin and a quiet, comfortable ride. Battery holds up great even on long highway drives. Great value for money considering the low running cost."
+222,BYD Atto 3,YouTube,2024-10-28,2,Expected much more for the money. The interior feels cheap and plasticky for the price.
+363,BYD Atto 3,Google Reviews,2024-10-28,5,Highly recommend it. Charging at home overnight is effortless and cheap. The pickup is smooth and the car feels powerful. Love the touchscreen and the seats are very comfy.
+653,Nissan Leaf,Google Reviews,2024-10-29,4,"It is an okay car overall, nothing special but does the job."
+90,BYD Atto 3,Google Reviews,2024-10-29,1,Quite disappointed with this car. The service center is unhelpful and overcharges for repairs.
+451,Tesla Model 3,Twitter,2024-10-29,2,Expected much more for the money. Battery drains too fast when using the ac. The infotainment system is laggy and frustrating to use.
+388,Tata Tiago EV,Twitter,2024-10-29,3,"Decent EV for city use, has its ups and downs."
+521,Tata Nexon EV,Amazon,2024-11-01,4,"Best decision I made this year. Spacious cabin and a quiet, comfortable ride. The battery range is amazing and easily lasts my weekly commute. The service experience was smooth and the staff was helpful."
+488,Tesla Model 3,YouTube,2024-11-01,2,Quite disappointed with this car. The infotainment system is laggy and frustrating to use.
+50,Kia EV6,Google Reviews,2024-11-01,5,Really happy with my purchase. The savings on fuel make it totally worth the price.
+547,Tesla Model Y,Google Reviews,2024-11-05,5,"Best decision I made this year. Spacious cabin and a quiet, comfortable ride. Charging at home overnight is effortless and cheap. Overall a fantastic value package for the features you get."
+765,BYD Atto 3,CarDekho,2024-11-07,2,Would not recommend it. After sales service is terrible and parts take weeks to arrive. The infotainment system is laggy and frustrating to use. Slow charging speed is a big drawback for long trips.
+126,Tata Nexon EV,Amazon,2024-11-07,4,"Decent EV for city use, has its ups and downs."
+69,Mahindra XUV400,YouTube,2024-11-08,2,Quite disappointed with this car. After sales service is terrible and parts take weeks to arrive. The infotainment system is laggy and frustrating to use.
+411,Nissan Leaf,Amazon,2024-11-09,5,"Absolutely love this car! The pickup is smooth and the car feels powerful. Real world range is better than advertised, very impressed. Great value for money considering the low running cost."
+62,Kia EV6,Google Reviews,2024-11-09,2,Quite disappointed with this car. After sales service is terrible and parts take weeks to arrive. Slow charging speed is a big drawback for long trips. Performance drops noticeably when the battery is low.
+92,BYD Atto 3,Twitter,2024-11-09,4,Highly recommend it. Charging at home overnight is effortless and cheap.
+535,Tesla Model Y,Google Reviews,2024-11-12,2,"Decent EV for city use, has its ups and downs."
+734,Tesla Model Y,Twitter,2024-11-14,5,Best decision I made this year. Instant torque and acceleration make driving so much fun.
+599,Tata Nexon EV,Amazon,2024-11-14,1,"Regret buying this. Real range is much lower than the claimed figures, disappointing. Charging takes forever and public chargers are always broken."
+452,Tesla Model Y,CarDekho,2024-11-17,4,"Absolutely love this car! Real world range is better than advertised, very impressed."
+159,Hyundai Kona Electric,CarDekho,2024-11-17,2,Expected much more for the money. Resale value is poor which makes it a bad investment.
+655,Mahindra XUV400,Amazon,2024-11-19,2,Would not recommend it. Performance drops noticeably when the battery is low. Finding a working charging station is a nightmare. The infotainment system is laggy and frustrating to use.
+516,Hyundai Kona Electric,Twitter,2024-11-20,5,Really happy with my purchase. Love the touchscreen and the seats are very comfy. Quick and hassle free service every time.
+142,Kia EV6,Amazon,2024-11-21,5,Really happy with my purchase. The interior is premium and super comfortable for long drives. The service experience was smooth and the staff was helpful.
+509,Tesla Model 3,Amazon,2024-11-21,5,Highly recommend it. The pickup is smooth and the car feels powerful. Fast charging is super convenient and quick.
+89,Tesla Model Y,CarDekho,2024-11-21,1,Regret buying this. The motor whines at high speed which is annoying. Battery drains too fast when using the ac. The infotainment system is laggy and frustrating to use.
+1,Tata Nexon EV,Amazon,2024-11-23,1,Would not recommend it. The service center is unhelpful and overcharges for repairs.
+490,Kia EV6,Twitter,2024-11-27,4,"The car is fine, meets basic expectations but could be better."
+396,Mahindra XUV400,CarDekho,2024-11-27,2,"Regret buying this. The price is on the higher side and service costs add up. Real range is much lower than the claimed figures, disappointing."
+234,BYD Atto 3,Amazon,2024-11-27,4,Best decision I made this year. The interior is premium and super comfortable for long drives. The service experience was smooth and the staff was helpful.
+379,Kia EV6,Google Reviews,2024-11-28,5,Highly recommend it. The interior is premium and super comfortable for long drives. The service experience was smooth and the staff was helpful. The pickup is smooth and the car feels powerful.
+385,Nissan Leaf,Amazon,2024-11-28,4,Highly recommend it. After sales support has been prompt and reliable. Charging at home overnight is effortless and cheap.
+221,BYD Atto 3,Amazon,2024-11-28,2,"Regret buying this. Range anxiety is real, i constantly worry about running out of charge."
+393,Nissan Leaf,Twitter,2024-11-28,2,Quite disappointed with this car. Slow charging speed is a big drawback for long trips. After sales service is terrible and parts take weeks to arrive.
+704,MG ZS EV,YouTube,2024-11-29,3,"Mixed feelings about it, some good points and some bad ones."
+238,Nissan Leaf,Amazon,2024-11-30,5,Highly recommend it. After sales support has been prompt and reliable. The pickup is smooth and the car feels powerful.
+652,Hyundai Kona Electric,Google Reviews,2024-11-30,2,"The car is fine, meets basic expectations but could be better."
+630,Kia EV6,Amazon,2024-12-02,5,Highly recommend it. The savings on fuel make it totally worth the price. The interior is premium and super comfortable for long drives. Battery holds up great even on long highway drives.
+727,MG ZS EV,Twitter,2024-12-02,2,"Regret buying this. Real range is much lower than the claimed figures, disappointing. The infotainment system is laggy and frustrating to use."
+273,Mahindra XUV400,CarDekho,2024-12-02,4,Really happy with my purchase. Instant torque and acceleration make driving so much fun. Quick and hassle free service every time.
+122,Hyundai Kona Electric,Amazon,2024-12-03,5,"Highly recommend it. Real world range is better than advertised, very impressed. The savings on fuel make it totally worth the price."
+583,Tata Tiago EV,CarDekho,2024-12-04,4,Really happy with my purchase. The charging network coverage has been reliable for me. Battery holds up great even on long highway drives.
+539,Kia EV6,YouTube,2024-12-05,5,"Absolutely love this car! Spacious cabin and a quiet, comfortable ride. Real world range is better than advertised, very impressed."
+713,BYD Atto 3,Twitter,2024-12-06,4,Really happy with my purchase. After sales support has been prompt and reliable. The savings on fuel make it totally worth the price.
+410,Tesla Model 3,Amazon,2024-12-07,2,Quite disappointed with this car. The interior feels cheap and plasticky for the price.
+695,Tesla Model Y,YouTube,2024-12-08,3,"The car is fine, meets basic expectations but could be better."
+692,Mahindra XUV400,Amazon,2024-12-10,5,Really happy with my purchase. The pickup is smooth and the car feels powerful.
+643,Tata Nexon EV,Amazon,2024-12-12,4,"Average experience so far, still getting used to it."
+667,Tata Tiago EV,Twitter,2024-12-13,2,Quite disappointed with this car. After sales service is terrible and parts take weeks to arrive. Slow charging speed is a big drawback for long trips.
+366,Tata Tiago EV,YouTube,2024-12-14,1,Regret buying this. After sales service is terrible and parts take weeks to arrive. Charging takes forever and public chargers are always broken. Acceleration feels sluggish compared to what i expected.
+543,MG ZS EV,Google Reviews,2024-12-14,4,Highly recommend it. Handling is excellent and the ride is silky smooth.
+79,Mahindra XUV400,Twitter,2024-12-15,5,"Absolutely love this car! Real world range is better than advertised, very impressed. Spacious cabin and a quiet, comfortable ride."
+102,Hyundai Kona Electric,CarDekho,2024-12-15,5,Highly recommend it. Charging at home overnight is effortless and cheap. The pickup is smooth and the car feels powerful. Love the touchscreen and the seats are very comfy.
+66,Tata Tiago EV,YouTube,2024-12-17,4,Absolutely love this car! Charging at home overnight is effortless and cheap. Quick and hassle free service every time.
+775,Mahindra XUV400,Twitter,2024-12-17,5,Absolutely love this car! The pickup is smooth and the car feels powerful. Quick and hassle free service every time.
+456,Kia EV6,Amazon,2024-12-18,2,"Quite disappointed with this car. Poor customer support, nobody responds to complaints."
+503,Mahindra XUV400,Amazon,2024-12-18,4,Best decision I made this year. After sales support has been prompt and reliable. Charging at home overnight is effortless and cheap.
+326,Tesla Model 3,CarDekho,2024-12-19,5,Really happy with my purchase. Battery holds up great even on long highway drives. Handling is excellent and the ride is silky smooth. Quick and hassle free service every time.
+39,BYD Atto 3,Google Reviews,2024-12-23,5,Best decision I made this year. Great value for money considering the low running cost.
+676,Tata Nexon EV,Amazon,2024-12-24,1,Quite disappointed with this car. Acceleration feels sluggish compared to what i expected.
+259,Tata Tiago EV,Amazon,2024-12-25,2,"Would not recommend it. Range anxiety is real, i constantly worry about running out of charge."
+444,Hyundai Kona Electric,YouTube,2024-12-27,5,Best decision I made this year. Great value for money considering the low running cost. The interior is premium and super comfortable for long drives. Quick and hassle free service every time.
+487,Tata Tiago EV,Amazon,2024-12-27,2,Expected much more for the money. Resale value is poor which makes it a bad investment.
+186,Hyundai Kona Electric,Twitter,2024-12-27,5,Highly recommend it. Instant torque and acceleration make driving so much fun.
+436,Hyundai Kona Electric,CarDekho,2024-12-28,2,"Regret buying this. Slow charging speed is a big drawback for long trips. Poor customer support, nobody responds to complaints."
+435,Mahindra XUV400,Twitter,2024-12-29,4,Best decision I made this year. The charging network coverage has been reliable for me. Handling is excellent and the ride is silky smooth.
+709,Kia EV6,CarDekho,2024-12-29,5,Highly recommend it. Battery holds up great even on long highway drives. Charging at home overnight is effortless and cheap.
+269,Tata Nexon EV,YouTube,2024-12-29,5,"Absolutely love this car! Real world range is better than advertised, very impressed. Love the touchscreen and the seats are very comfy. Great value for money considering the low running cost."
+584,Kia EV6,YouTube,2024-12-30,4,Really happy with my purchase. After sales support has been prompt and reliable.
+130,Tesla Model Y,YouTube,2024-12-30,5,"Highly recommend it. I get solid mileage on a single charge, no range anxiety at all."
+208,Tesla Model 3,CarDekho,2024-12-31,1,"Quite disappointed with this car. Back seat is cramped and uncomfortable on long trips. Poor customer support, nobody responds to complaints."
+790,Tesla Model Y,CarDekho,2024-12-31,2,"The car is fine, meets basic expectations but could be better."
+528,Tata Tiago EV,CarDekho,2025-01-02,2,"The car is fine, meets basic expectations but could be better."
+762,Kia EV6,Amazon,2025-01-04,3,"The car is fine, meets basic expectations but could be better."
+189,MG ZS EV,YouTube,2025-01-04,1,Quite disappointed with this car. Acceleration feels sluggish compared to what i expected. The infotainment system is laggy and frustrating to use.
+781,Nissan Leaf,Twitter,2025-01-04,2,"The car is fine, meets basic expectations but could be better."
+331,Tata Tiago EV,YouTube,2025-01-07,5,"Really happy with my purchase. The charging network coverage has been reliable for me. I get solid mileage on a single charge, no range anxiety at all."
+587,Kia EV6,YouTube,2025-01-07,5,"Highly recommend it. Spacious cabin and a quiet, comfortable ride. Instant torque and acceleration make driving so much fun. The savings on fuel make it totally worth the price."
+591,BYD Atto 3,Amazon,2025-01-09,2,"Would not recommend it. Poor customer support, nobody responds to complaints."
+250,Tata Tiago EV,Google Reviews,2025-01-11,5,"Absolutely love this car! I get solid mileage on a single charge, no range anxiety at all. Overall a fantastic value package for the features you get."
+542,Nissan Leaf,Twitter,2025-01-11,5,"Really happy with my purchase. Spacious cabin and a quiet, comfortable ride. Overall a fantastic value package for the features you get."
+551,Tesla Model Y,Amazon,2025-01-12,2,"Would not recommend it. Way too expensive for what it offers, not worth the money."
+101,Tesla Model 3,Twitter,2025-01-13,4,"Mixed feelings about it, some good points and some bad ones."
+432,Kia EV6,CarDekho,2025-01-18,4,"Really happy with my purchase. I get solid mileage on a single charge, no range anxiety at all. Love the touchscreen and the seats are very comfy. After sales support has been prompt and reliable."
+668,Tesla Model Y,YouTube,2025-01-22,5,Best decision I made this year. Quick and hassle free service every time.
+184,Tesla Model Y,Amazon,2025-01-23,5,"Best decision I made this year. Spacious cabin and a quiet, comfortable ride. The savings on fuel make it totally worth the price."
+794,Nissan Leaf,YouTube,2025-01-23,3,"The car is fine, meets basic expectations but could be better."
+534,BYD Atto 3,CarDekho,2025-01-25,5,Really happy with my purchase. Great value for money considering the low running cost. Instant torque and acceleration make driving so much fun.
+522,Tata Tiago EV,CarDekho,2025-01-25,4,"The car is fine, meets basic expectations but could be better."
+568,Tesla Model Y,Amazon,2025-01-27,1,Regret buying this. The interior feels cheap and plasticky for the price. Charging takes forever and public chargers are always broken. Acceleration feels sluggish compared to what i expected.
+744,Kia EV6,Amazon,2025-01-29,2,"Expected much more for the money. Real range is much lower than the claimed figures, disappointing."
+298,BYD Atto 3,Google Reviews,2025-01-30,1,"Regret buying this. Real range is much lower than the claimed figures, disappointing. Resale value is poor which makes it a bad investment."
+440,Mahindra XUV400,CarDekho,2025-01-30,2,Quite disappointed with this car. The price is on the higher side and service costs add up.
+381,Tata Nexon EV,Twitter,2025-01-31,5,Absolutely love this car! The savings on fuel make it totally worth the price. Quick and hassle free service every time.
+731,MG ZS EV,Amazon,2025-02-01,5,Best decision I made this year. The charging network coverage has been reliable for me. Handling is excellent and the ride is silky smooth.
+397,Hyundai Kona Electric,CarDekho,2025-02-01,3,"It is an okay car overall, nothing special but does the job."
+251,Tata Tiago EV,Amazon,2025-02-03,1,Quite disappointed with this car. The motor whines at high speed which is annoying. Finding a working charging station is a nightmare.
+115,MG ZS EV,Twitter,2025-02-04,1,Would not recommend it. Back seat is cramped and uncomfortable on long trips.
+72,BYD Atto 3,CarDekho,2025-02-07,4,"It is an okay car overall, nothing special but does the job."
+423,Tata Nexon EV,Amazon,2025-02-08,2,"Expected much more for the money. Real range is much lower than the claimed figures, disappointing."
+448,MG ZS EV,CarDekho,2025-02-09,2,"Regret buying this. Real range is much lower than the claimed figures, disappointing. Resale value is poor which makes it a bad investment. Finding a working charging station is a nightmare."
+648,Tata Nexon EV,YouTube,2025-02-09,2,"Would not recommend it. Way too expensive for what it offers, not worth the money."
+317,Tesla Model Y,CarDekho,2025-02-09,1,Would not recommend it. Performance drops noticeably when the battery is low. Back seat is cramped and uncomfortable on long trips.
+60,Hyundai Kona Electric,Twitter,2025-02-10,5,"Highly recommend it. Spacious cabin and a quiet, comfortable ride."
+243,Mahindra XUV400,CarDekho,2025-02-11,1,Expected much more for the money. The infotainment system is laggy and frustrating to use. The range drops drastically in winter and it worries me. Finding a working charging station is a nightmare.
+151,BYD Atto 3,YouTube,2025-02-11,5,Absolutely love this car! The charging network coverage has been reliable for me. The service experience was smooth and the staff was helpful.
+622,Mahindra XUV400,Amazon,2025-02-12,5,Best decision I made this year. Handling is excellent and the ride is silky smooth. Charging at home overnight is effortless and cheap. After sales support has been prompt and reliable.
+240,Tata Tiago EV,Amazon,2025-02-13,3,"The car is fine, meets basic expectations but could be better."
+232,Mahindra XUV400,YouTube,2025-02-14,2,Regret buying this. Charging takes forever and public chargers are always broken. The motor whines at high speed which is annoying.
+540,Kia EV6,Twitter,2025-02-16,2,"Quite disappointed with this car. Real range is much lower than the claimed figures, disappointing. Finding a working charging station is a nightmare."
+18,BYD Atto 3,Amazon,2025-02-17,5,Absolutely love this car! Great value for money considering the low running cost. Fast charging is super convenient and quick.
+254,Tesla Model Y,YouTube,2025-02-18,2,"Expected much more for the money. The price is on the higher side and service costs add up. Poor customer support, nobody responds to complaints."
+138,Hyundai Kona Electric,Amazon,2025-02-19,4,Best decision I made this year. Fast charging is super convenient and quick. Instant torque and acceleration make driving so much fun.
+77,Tesla Model Y,Google Reviews,2025-02-19,2,"Would not recommend it. Way too expensive for what it offers, not worth the money. After sales service is terrible and parts take weeks to arrive."
+183,Hyundai Kona Electric,YouTube,2025-02-20,5,Highly recommend it. The interior is premium and super comfortable for long drives.
+554,Hyundai Kona Electric,YouTube,2025-02-21,4,"Mixed feelings about it, some good points and some bad ones."
+789,Mahindra XUV400,YouTube,2025-03-02,3,"It is an okay car overall, nothing special but does the job."
+315,Tata Nexon EV,YouTube,2025-03-03,5,Best decision I made this year. Battery holds up great even on long highway drives.
+300,BYD Atto 3,Amazon,2025-03-05,5,Best decision I made this year. The battery range is amazing and easily lasts my weekly commute. Charging at home overnight is effortless and cheap. The savings on fuel make it totally worth the price.
+402,Hyundai Kona Electric,CarDekho,2025-03-08,3,"The car is fine, meets basic expectations but could be better."
+582,MG ZS EV,CarDekho,2025-03-08,2,"Average experience so far, still getting used to it."
+387,Tata Nexon EV,Google Reviews,2025-03-09,5,Highly recommend it. After sales support has been prompt and reliable. The battery range is amazing and easily lasts my weekly commute.
+64,Tata Tiago EV,Amazon,2025-03-10,2,"Quite disappointed with this car. Way too expensive for what it offers, not worth the money. The motor whines at high speed which is annoying. After sales service is terrible and parts take weeks to arrive."
+301,Kia EV6,CarDekho,2025-03-14,1,"Expected much more for the money. Poor customer support, nobody responds to complaints. Back seat is cramped and uncomfortable on long trips."
+670,Tesla Model 3,Twitter,2025-03-17,2,Quite disappointed with this car. The motor whines at high speed which is annoying. The interior feels cheap and plasticky for the price.
+86,Tata Tiago EV,Twitter,2025-03-17,4,Absolutely love this car! Quick and hassle free service every time. The savings on fuel make it totally worth the price.
+694,Nissan Leaf,CarDekho,2025-03-19,2,Would not recommend it. The motor whines at high speed which is annoying.
+168,Tesla Model Y,Twitter,2025-03-21,2,"Quite disappointed with this car. The motor whines at high speed which is annoying. Real range is much lower than the claimed figures, disappointing."
+13,Tata Nexon EV,CarDekho,2025-03-22,5,Absolutely love this car! Charging at home overnight is effortless and cheap. The interior is premium and super comfortable for long drives.
+559,Tesla Model Y,Twitter,2025-03-22,4,"Really happy with my purchase. Overall a fantastic value package for the features you get. I get solid mileage on a single charge, no range anxiety at all."
+749,Mahindra XUV400,YouTube,2025-03-22,1,Quite disappointed with this car. Slow charging speed is a big drawback for long trips. Resale value is poor which makes it a bad investment.
+669,Nissan Leaf,Amazon,2025-03-22,5,Really happy with my purchase. Fast charging is super convenient and quick.
+307,Hyundai Kona Electric,Amazon,2025-03-25,4,Highly recommend it. The service experience was smooth and the staff was helpful.
+297,Kia EV6,Amazon,2025-03-25,1,Would not recommend it. Performance drops noticeably when the battery is low. The service center is unhelpful and overcharges for repairs. Back seat is cramped and uncomfortable on long trips.
+107,Tesla Model 3,Twitter,2025-03-26,1,Regret buying this. Acceleration feels sluggish compared to what i expected.
+211,Kia EV6,Twitter,2025-03-26,5,Absolutely love this car! The pickup is smooth and the car feels powerful. Battery holds up great even on long highway drives.
+608,BYD Atto 3,YouTube,2025-03-27,5,Best decision I made this year. Fast charging is super convenient and quick.
+785,Kia EV6,Twitter,2025-03-29,2,Would not recommend it. Resale value is poor which makes it a bad investment. Acceleration feels sluggish compared to what i expected. Back seat is cramped and uncomfortable on long trips.
+178,Mahindra XUV400,Twitter,2025-03-31,2,Expected much more for the money. The motor whines at high speed which is annoying. After sales service is terrible and parts take weeks to arrive. Back seat is cramped and uncomfortable on long trips.
+389,Tata Nexon EV,Google Reviews,2025-03-31,5,Highly recommend it. The service experience was smooth and the staff was helpful.
+113,Tata Tiago EV,Google Reviews,2025-04-01,2,Expected much more for the money. The infotainment system is laggy and frustrating to use.
+42,Hyundai Kona Electric,YouTube,2025-04-01,1,Quite disappointed with this car. The interior feels cheap and plasticky for the price. Charging takes forever and public chargers are always broken. The service center is unhelpful and overcharges for repairs.
+356,Hyundai Kona Electric,CarDekho,2025-04-01,3,"Decent EV for city use, has its ups and downs."
+718,BYD Atto 3,YouTube,2025-04-02,5,Absolutely love this car! The savings on fuel make it totally worth the price. After sales support has been prompt and reliable.
+493,Nissan Leaf,Amazon,2025-04-03,1,"Quite disappointed with this car. Range anxiety is real, i constantly worry about running out of charge. Finding a working charging station is a nightmare."
+116,MG ZS EV,YouTube,2025-04-05,5,Best decision I made this year. Charging at home overnight is effortless and cheap. Love the touchscreen and the seats are very comfy.
+754,Hyundai Kona Electric,Twitter,2025-04-08,5,"Absolutely love this car! Spacious cabin and a quiet, comfortable ride. Great value for money considering the low running cost. The service experience was smooth and the staff was helpful."
+287,MG ZS EV,Amazon,2025-04-09,1,"Regret buying this. The price is on the higher side and service costs add up. Performance drops noticeably when the battery is low. Range anxiety is real, i constantly worry about running out of charge."
+478,Tata Tiago EV,YouTube,2025-04-10,2,Quite disappointed with this car. Charging takes forever and public chargers are always broken. The service center is unhelpful and overcharges for repairs.
+201,Tata Tiago EV,CarDekho,2025-04-13,2,"Mixed feelings about it, some good points and some bad ones."
+176,Mahindra XUV400,YouTube,2025-04-14,2,"Regret buying this. The range drops drastically in winter and it worries me. Way too expensive for what it offers, not worth the money. Charging takes forever and public chargers are always broken."
+424,Nissan Leaf,YouTube,2025-04-16,4,Really happy with my purchase. Great value for money considering the low running cost. Quick and hassle free service every time.
+475,Nissan Leaf,Twitter,2025-04-16,4,"Really happy with my purchase. Overall a fantastic value package for the features you get. Spacious cabin and a quiet, comfortable ride. I get solid mileage on a single charge, no range anxiety at all."
+626,Tesla Model Y,YouTube,2025-04-17,4,Really happy with my purchase. Overall a fantastic value package for the features you get. Quick and hassle free service every time.
+546,Tesla Model Y,Google Reviews,2025-04-18,2,Would not recommend it. Back seat is cramped and uncomfortable on long trips.
+672,Tesla Model 3,Twitter,2025-04-20,2,"Would not recommend it. The infotainment system is laggy and frustrating to use. Real range is much lower than the claimed figures, disappointing. Charging takes forever and public chargers are always broken."
+777,BYD Atto 3,Twitter,2025-04-21,4,"Decent EV for city use, has its ups and downs."
+614,Tata Nexon EV,Amazon,2025-04-21,5,"Best decision I made this year. Spacious cabin and a quiet, comfortable ride. Charging at home overnight is effortless and cheap. Quick and hassle free service every time."
+382,BYD Atto 3,CarDekho,2025-04-23,5,Absolutely love this car! Overall a fantastic value package for the features you get. Handling is excellent and the ride is silky smooth.
+791,Kia EV6,CarDekho,2025-04-23,5,Highly recommend it. The savings on fuel make it totally worth the price. Instant torque and acceleration make driving so much fun.
+799,MG ZS EV,Google Reviews,2025-04-29,5,Highly recommend it. Handling is excellent and the ride is silky smooth. The savings on fuel make it totally worth the price.
+38,Tesla Model Y,YouTube,2025-04-29,1,"Regret buying this. Poor customer support, nobody responds to complaints. The price is on the higher side and service costs add up."
+428,Hyundai Kona Electric,Twitter,2025-04-29,1,"Would not recommend it. After sales service is terrible and parts take weeks to arrive. Way too expensive for what it offers, not worth the money. Performance drops noticeably when the battery is low."
+285,Tesla Model Y,Amazon,2025-05-01,2,Regret buying this. The price is on the higher side and service costs add up. The range drops drastically in winter and it worries me.
+549,Tata Tiago EV,YouTube,2025-05-02,1,"Quite disappointed with this car. After sales service is terrible and parts take weeks to arrive. The motor whines at high speed which is annoying. Way too expensive for what it offers, not worth the money."
+59,Tesla Model 3,CarDekho,2025-05-02,2,"Expected much more for the money. Range anxiety is real, i constantly worry about running out of charge. The motor whines at high speed which is annoying."
+609,Nissan Leaf,Amazon,2025-05-05,5,Best decision I made this year. Handling is excellent and the ride is silky smooth. Charging at home overnight is effortless and cheap.
+414,Tesla Model Y,Amazon,2025-05-05,5,Absolutely love this car! After sales support has been prompt and reliable. Instant torque and acceleration make driving so much fun.
+629,Tesla Model Y,Google Reviews,2025-05-06,2,"Would not recommend it. Performance drops noticeably when the battery is low. The infotainment system is laggy and frustrating to use. Way too expensive for what it offers, not worth the money."
+65,Tata Tiago EV,CarDekho,2025-05-09,3,"It is an okay car overall, nothing special but does the job."
+258,Mahindra XUV400,Amazon,2025-05-09,3,"Mixed feelings about it, some good points and some bad ones."
+352,Nissan Leaf,Twitter,2025-05-09,4,Really happy with my purchase. Overall a fantastic value package for the features you get. The interior is premium and super comfortable for long drives.
+514,MG ZS EV,YouTube,2025-05-09,1,"Quite disappointed with this car. The price is on the higher side and service costs add up. After sales service is terrible and parts take weeks to arrive. Real range is much lower than the claimed figures, disappointing."
+760,BYD Atto 3,Amazon,2025-05-10,5,"Highly recommend it. Charging at home overnight is effortless and cheap. Spacious cabin and a quiet, comfortable ride."
+466,Nissan Leaf,Twitter,2025-05-10,1,Would not recommend it. Acceleration feels sluggish compared to what i expected. Finding a working charging station is a nightmare.
+56,MG ZS EV,CarDekho,2025-05-10,5,Highly recommend it. Love the touchscreen and the seats are very comfy. After sales support has been prompt and reliable. Instant torque and acceleration make driving so much fun.
+295,Tata Nexon EV,Twitter,2025-05-12,5,Best decision I made this year. Quick and hassle free service every time. The interior is premium and super comfortable for long drives. Charging at home overnight is effortless and cheap.
+161,Tesla Model Y,Twitter,2025-05-14,5,Really happy with my purchase. Great value for money considering the low running cost. Instant torque and acceleration make driving so much fun.
+724,Kia EV6,Amazon,2025-05-15,2,"Regret buying this. Poor customer support, nobody responds to complaints. Acceleration feels sluggish compared to what i expected."
+337,Tesla Model 3,CarDekho,2025-05-15,1,Regret buying this. Acceleration feels sluggish compared to what i expected. After sales service is terrible and parts take weeks to arrive.
+729,Kia EV6,Google Reviews,2025-05-16,2,"Would not recommend it. Way too expensive for what it offers, not worth the money. Charging takes forever and public chargers are always broken. Real range is much lower than the claimed figures, disappointing."
+249,Tesla Model Y,YouTube,2025-05-17,2,Would not recommend it. Back seat is cramped and uncomfortable on long trips. After sales service is terrible and parts take weeks to arrive. Finding a working charging station is a nightmare.
+784,Mahindra XUV400,CarDekho,2025-05-17,5,Really happy with my purchase. Great value for money considering the low running cost. The interior is premium and super comfortable for long drives.
+204,Mahindra XUV400,Amazon,2025-05-17,4,"The car is fine, meets basic expectations but could be better."
+715,Tesla Model Y,Google Reviews,2025-05-19,5,Really happy with my purchase. The interior is premium and super comfortable for long drives. After sales support has been prompt and reliable.
+462,Kia EV6,Amazon,2025-05-21,4,Really happy with my purchase. The interior is premium and super comfortable for long drives. Great value for money considering the low running cost.
+416,Tesla Model Y,Amazon,2025-05-21,5,Best decision I made this year. Battery holds up great even on long highway drives. Overall a fantastic value package for the features you get.
+30,Mahindra XUV400,Amazon,2025-05-21,1,"Would not recommend it. Range anxiety is real, i constantly worry about running out of charge."
+105,Tesla Model Y,Twitter,2025-05-22,2,Expected much more for the money. Battery drains too fast when using the ac. The motor whines at high speed which is annoying.
+766,Mahindra XUV400,Google Reviews,2025-05-23,4,"The car is fine, meets basic expectations but could be better."
+511,Hyundai Kona Electric,Twitter,2025-05-24,5,Really happy with my purchase. The savings on fuel make it totally worth the price. Charging at home overnight is effortless and cheap.
+519,Tata Nexon EV,CarDekho,2025-05-24,2,Expected much more for the money. Performance drops noticeably when the battery is low. Resale value is poor which makes it a bad investment.
+596,BYD Atto 3,YouTube,2025-05-25,5,Best decision I made this year. Great value for money considering the low running cost. Fast charging is super convenient and quick. The battery range is amazing and easily lasts my weekly commute.
+343,Tesla Model 3,YouTube,2025-05-25,5,Best decision I made this year. After sales support has been prompt and reliable.
+303,Kia EV6,Twitter,2025-05-28,4,"Average experience so far, still getting used to it."
+125,Tesla Model 3,Twitter,2025-05-29,2,Would not recommend it. The interior feels cheap and plasticky for the price. Finding a working charging station is a nightmare.
+22,Tesla Model Y,Amazon,2025-05-30,5,Absolutely love this car! The interior is premium and super comfortable for long drives. Fast charging is super convenient and quick.
+14,MG ZS EV,Google Reviews,2025-05-31,2,Expected much more for the money. The motor whines at high speed which is annoying.
+523,Hyundai Kona Electric,Twitter,2025-06-03,4,Absolutely love this car! Fast charging is super convenient and quick. The interior is premium and super comfortable for long drives.
+272,Kia EV6,Twitter,2025-06-03,4,Absolutely love this car! Battery holds up great even on long highway drives.
+24,Nissan Leaf,YouTube,2025-06-03,5,"Best decision I made this year. Instant torque and acceleration make driving so much fun. The charging network coverage has been reliable for me. I get solid mileage on a single charge, no range anxiety at all."
+611,Kia EV6,Amazon,2025-06-04,1,Expected much more for the money. Acceleration feels sluggish compared to what i expected. The infotainment system is laggy and frustrating to use.
+44,Hyundai Kona Electric,Twitter,2025-06-04,2,"Would not recommend it. Way too expensive for what it offers, not worth the money. After sales service is terrible and parts take weeks to arrive. Slow charging speed is a big drawback for long trips."
+400,Nissan Leaf,Amazon,2025-06-10,4,"The car is fine, meets basic expectations but could be better."
+104,Tata Nexon EV,YouTube,2025-06-10,5,Highly recommend it. The battery range is amazing and easily lasts my weekly commute. Handling is excellent and the ride is silky smooth.
+157,MG ZS EV,Google Reviews,2025-06-13,2,Expected much more for the money. The range drops drastically in winter and it worries me. Resale value is poor which makes it a bad investment.
+165,Tesla Model 3,YouTube,2025-06-14,2,Would not recommend it. The interior feels cheap and plasticky for the price. After sales service is terrible and parts take weeks to arrive. Performance drops noticeably when the battery is low.
+485,Nissan Leaf,Twitter,2025-06-14,2,"Expected much more for the money. Poor customer support, nobody responds to complaints."
+409,Tesla Model 3,YouTube,2025-06-16,2,"Quite disappointed with this car. Slow charging speed is a big drawback for long trips. Real range is much lower than the claimed figures, disappointing."
+612,Tesla Model Y,YouTube,2025-06-17,2,"Regret buying this. Poor customer support, nobody responds to complaints. Way too expensive for what it offers, not worth the money."
